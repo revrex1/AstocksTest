@@ -957,8 +957,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "玻璃玻纤",
+      "changePct": 7.77,
+      "mainNetInflowYi": 4.61,
+      "leader": "宏和科技"
+    },
+    {
+      "name": "半导体",
+      "changePct": 7.62,
+      "mainNetInflowYi": 125.33,
+      "leader": "华海诚科"
+    },
+    {
+      "name": "通用设备",
+      "changePct": 7.6,
+      "mainNetInflowYi": 40.12,
+      "leader": "精测电子"
+    },
+    {
+      "name": "自动化设备",
+      "changePct": 7.34,
+      "mainNetInflowYi": 22.29,
+      "leader": "田中精机"
+    },
+    {
+      "name": "电子化学品Ⅱ",
+      "changePct": 7.13,
+      "mainNetInflowYi": 12.29,
+      "leader": "菲沃泰"
+    },
+    {
+      "name": "非金属材料Ⅱ",
+      "changePct": 7.0,
+      "mainNetInflowYi": 1.9,
+      "leader": "联瑞新材"
+    },
+    {
+      "name": "家电零部件Ⅱ",
+      "changePct": 6.7,
+      "mainNetInflowYi": 5.5,
+      "leader": "珠城科技"
+    },
+    {
+      "name": "数字媒体",
+      "changePct": 6.69,
+      "mainNetInflowYi": 7.76,
+      "leader": "凡拓数创"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -7.34,
+      "mainNetInflow5dYi": 83.56,
+      "mainNetInflow10dYi": 72.9
+    },
+    "000333": {
+      "code": "000333",
+      "name": "美的集团",
+      "mainNetInflowYi": -2.99,
+      "mainNetInflow5dYi": -2.87,
+      "mainNetInflow10dYi": -0.62
+    },
+    "300274": {
+      "code": "300274",
+      "name": "阳光电源",
+      "mainNetInflowYi": 0.0,
+      "mainNetInflow5dYi": 9.72,
+      "mainNetInflow10dYi": 1.88
+    },
+    "688008": {
+      "code": "688008",
+      "name": "澜起科技",
+      "mainNetInflowYi": 7.76,
+      "mainNetInflow5dYi": 6.67,
+      "mainNetInflow10dYi": -7.61
+    },
+    "000568": {
+      "code": "000568",
+      "name": "泸州老窖",
+      "mainNetInflowYi": 0.5,
+      "mainNetInflow5dYi": -1.53,
+      "mainNetInflow10dYi": 0.05
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": 4.21,
+      "mainNetInflow5dYi": 24.38,
+      "mainNetInflow10dYi": 19.4
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": 0.15,
+      "mainNetInflow5dYi": 7.66,
+      "mainNetInflow10dYi": 4.42
+    },
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": 3.41,
+      "mainNetInflow5dYi": 3.98,
+      "mainNetInflow10dYi": 13.01
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
