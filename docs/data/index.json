@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 09:33:47",
+  "updated_at": "2026-12-01 15:05:19",
   "source": "live",
   "bench": {
     "code": "sh000300",
@@ -41,18 +41,18 @@
     "2026-12-01"
   ],
   "summary": {
-    "nav": 1.082,
-    "bench_nav": 0.9885,
-    "excess_nav": 0.0946,
-    "win_rate": 0.5107,
-    "avg": 0.0026,
-    "avg_excess": 0.003,
-    "profit_factor": 1.266,
-    "samples": 233,
-    "days": 30,
+    "nav": 1.0704,
+    "bench_nav": 0.9808,
+    "excess_nav": 0.0914,
+    "win_rate": 0.5062,
+    "avg": 0.0022,
+    "avg_excess": 0.0028,
+    "profit_factor": 1.2188,
+    "samples": 241,
+    "days": 31,
     "max_dd": -0.0444,
     "verdict": "中性",
-    "verdict_reason": "胜率 51%、超额 +0.30%，无显著优势"
+    "verdict_reason": "胜率 51%、超额 +0.28%，无显著优势"
   },
   "daily": [
     {
@@ -386,10 +386,10 @@
       "strong": 1,
       "watch": 7,
       "win_rate": 0.875,
-      "avg_ret": 0.0081,
-      "avg_excess": 0.0067,
+      "avg_ret": 0.0075,
+      "avg_excess": 0.0061,
       "bench_pct": 0.0014,
-      "nav": 0.9984,
+      "nav": 0.9978,
       "bench_nav": 0.9523,
       "provisional": false
     },
@@ -402,7 +402,7 @@
       "avg_ret": 0.0037,
       "avg_excess": 0.0203,
       "bench_pct": -0.0165,
-      "nav": 1.0021,
+      "nav": 1.0015,
       "bench_nav": 0.9366,
       "provisional": false
     },
@@ -415,7 +415,7 @@
       "avg_ret": -0.0011,
       "avg_excess": -0.0017,
       "bench_pct": 0.0006,
-      "nav": 1.001,
+      "nav": 1.0004,
       "bench_nav": 0.9371,
       "provisional": false
     },
@@ -425,10 +425,10 @@
       "strong": 5,
       "watch": 3,
       "win_rate": 0.5,
-      "avg_ret": 0.0484,
-      "avg_excess": 0.0067,
+      "avg_ret": 0.0477,
+      "avg_excess": 0.0061,
       "bench_pct": 0.0417,
-      "nav": 1.0495,
+      "nav": 1.0481,
       "bench_nav": 0.9762,
       "provisional": false
     },
@@ -441,7 +441,7 @@
       "avg_ret": 0.031,
       "avg_excess": 0.0184,
       "bench_pct": 0.0126,
-      "nav": 1.082,
+      "nav": 1.0806,
       "bench_nav": 0.9885,
       "provisional": false
     },
@@ -450,68 +450,68 @@
       "picks": 8,
       "strong": 2,
       "watch": 6,
-      "win_rate": null,
-      "avg_ret": null,
-      "avg_excess": null,
-      "bench_pct": -0.0102,
-      "nav": null,
-      "bench_nav": null,
-      "provisional": true
+      "win_rate": 0.375,
+      "avg_ret": -0.0094,
+      "avg_excess": -0.0016,
+      "bench_pct": -0.0078,
+      "nav": 1.0704,
+      "bench_nav": 0.9808,
+      "provisional": false
     }
   ],
   "layers": {
     "强推": {
-      "n": 114,
-      "win_rate": 0.4737,
-      "avg": 0.002,
-      "profit_factor": 1.1863
+      "n": 116,
+      "win_rate": 0.4741,
+      "avg": 0.0017,
+      "profit_factor": 1.1531
     },
     "可关注": {
-      "n": 119,
-      "win_rate": 0.5462,
-      "avg": 0.0032,
-      "profit_factor": 1.3599
+      "n": 125,
+      "win_rate": 0.536,
+      "avg": 0.0026,
+      "profit_factor": 1.2945
     },
     "Top3": {
-      "n": 89,
-      "win_rate": 0.5169,
-      "avg": 0.001,
-      "profit_factor": 1.0834
+      "n": 92,
+      "win_rate": 0.5109,
+      "avg": 0.0004,
+      "profit_factor": 1.0351
     },
     "4名以后": {
-      "n": 144,
-      "win_rate": 0.5069,
-      "avg": 0.0036,
-      "profit_factor": 1.4187
+      "n": 149,
+      "win_rate": 0.5034,
+      "avg": 0.0033,
+      "profit_factor": 1.3738
     }
   },
   "horizons": {
     "T+1": {
-      "n": 225,
-      "win_rate": 0.4444,
-      "avg": -0.0023
+      "n": 233,
+      "win_rate": 0.4549,
+      "avg": -0.0016
     },
     "T+3": {
-      "n": 209,
-      "win_rate": 0.4067,
-      "avg": -0.0108
+      "n": 217,
+      "win_rate": 0.4055,
+      "avg": -0.0095
     },
     "T+5": {
-      "n": 193,
-      "win_rate": 0.456,
-      "avg": -0.013
+      "n": 201,
+      "win_rate": 0.4478,
+      "avg": -0.0127
     }
   },
   "paper": {
     "view": "all",
-    "orders": 101,
+    "orders": 103,
     "filled": 11,
     "closed": 9,
     "open": 2,
-    "pending": 5,
-    "expired": 85,
+    "pending": 3,
+    "expired": 89,
     "skipped": 0,
-    "fill_rate": 0.10891089108910891,
+    "fill_rate": 0.10679611650485436,
     "win_rate": 0.2222222222222222,
     "avg_ret": -0.05006666666666667,
     "med_ret": -0.0714,
@@ -546,12 +546,12 @@
       "capital": 100000.0,
       "cash": 69937.83,
       "open_cost": 25115.25,
-      "open_value": 24614.0,
+      "open_value": 24369.0,
       "realized": -4946.92,
-      "unrealized": -501.25,
-      "equity": 94551.83,
-      "total_return": -0.054481699999999966,
-      "exposure": 0.26032283034606524,
+      "unrealized": -746.25,
+      "equity": 94306.83,
+      "total_return": -0.05693170000000003,
+      "exposure": 0.25840122078114597,
       "positions": [
         {
           "id": 811,
@@ -580,22 +580,22 @@
           "status": "open",
           "shares_left": 100,
           "realized": 0.0,
-          "last_price": 153.5,
-          "last_date": "2026-11-30",
-          "ret_pct": 0.0164,
-          "bench_ret": 0.0002,
-          "excess": 0.0162,
-          "hold_days": 17,
+          "last_price": 150.99,
+          "last_date": "2026-12-01",
+          "ret_pct": -0.0002,
+          "bench_ret": -0.0076,
+          "excess": 0.0074,
+          "hold_days": 18,
           "mfe": 0.0452,
           "mae": -0.0891,
           "plan_json": "{\"trade_date\": \"2026-11-05\", \"code\": \"603259\", \"name\": \"药明康德\", \"schedule\": [{\"effective\": \"2026-11-05\", \"stop\": 142.86, \"tps\": [162.18, 171.91, 182.23], \"hold\": 45}, {\"effective\": \"2026-11-06\", \"stop\": 135.51, \"tps\": [158.1, 167.58, 177.64], \"hold\": 45}], \"rating\": \"强推\", \"total_score\": 71.2, \"entry_mode\": \"open\", \"entry_src\": \"open\", \"entry_policy\": \"secondary/ratio-v1\", \"entry_target\": 150.97, \"valid_days\": 3, \"stop_price\": 135.51, \"tp_prices\": [158.1, 167.58, 177.64], \"holding_days\": 45, \"notes\": [\"买点 151.37 ≥ 开盘 150.97，按开盘价成交\"], \"suggestion\": {\"rating\": \"强推\", \"ratingReason\": \"医疗服务龙头估值合理，高净利增长契合医药赛道主线\", \"totalWeight\": 90, \"primaryEntry\": 154.46, \"secondaryEntry\": 151.37, \"positions\": [{\"level\": 1, \"name\": \"首档-放量突破\", \"price\": 154.46, \"weight\": 30, \"trigger\": \"量比 1.31 配合站上 MA10(143.67)，154.46 元突破即追\"}, {\"level\": 2, \"name\": \"次档-稳健加仓\", \"price\": 151.37, \"weight\": 40, \"trigger\": \"缩量回踩 151.37 元（现价下浮 2.0% 的参考位）附近，量比<1.0、换手 3-8%\"}, {\"level\": 3, \"name\": \"末档-左侧深蹲\", \"price\": 143.64, \"weight\": 30, \"trigger\": \"跌至 143.64 元（现价下浮 7.0% 的参考位）附近企稳\"}], \"stopLoss\": 142.86, \"stopLossReason\": \"以现价下浮 8% 作为风控参考线\", \"resistance\": 182.23, \"takeProfits\": [{\"level\": 1, \"pct\": 5, \"price\": 162.18, \"reason\": \"上方首阻力 157.17，本轮按 +5% 分批减仓\"}, {\"level\": 2, \"pct\": 11.3, \"price\": 171.91, \"reason\": \"上方次阻力 158.88，本轮按 +11.3% 分批减仓\"}, {\"level\": 3, \"pct\": 17.98, \"price\": 182.23, \"reason\": \"52 周高位 (173.60)\"}], \"holdingDays\": 45, \"holdingTag\": \"中线\", \"signals\": [{\"type\": \"add\", \"title\": \"均线多头排列确立\", \"condition\": \"MA5>MA10>MA20>MA60 全部满足时加仓 2 档\"}, {\"type\": \"sell\", \"title\": \"跌破止损位\", \"condition\": \"收盘价 < 142.86 立即清仓\"}, {\"type\": \"reduce\", \"title\": \"到达末档止盈目标\", \"condition\": \"价格触及 182.23 区域减仓 1/2\"}], \"mode\": \"从零建仓\", \"portfolio\": null, \"actions\": [], \"overrideApplied\": false, \"overrideNote\": null, \"overrideSource\": null, \"technicalAvailable\": true}}",
           "created_at": "2026-11-12 09:03:54",
-          "updated_at": "2026-12-01 09:33:21",
+          "updated_at": "2026-12-01 15:05:18",
           "snapshot_id": 106,
           "path_src": "daily",
           "execs": [
             {
-              "id": 455,
+              "id": 457,
               "trade_id": 811,
               "exec_date": "2026-11-05",
               "code": "603259",
@@ -605,13 +605,13 @@
               "amount": 15097.0,
               "fee": 5.15,
               "reason": "entry",
-              "created_at": "2026-11-30 15:07:13"
+              "created_at": "2026-12-01 15:05:18"
             }
           ],
           "cost": 15102.15,
-          "value": 15350.0,
-          "pnl": 247.85,
-          "pnl_pct": 0.01641157053796971
+          "value": 15099.0,
+          "pnl": -3.15,
+          "pnl_pct": -0.00020857957310715936
         },
         {
           "id": 805,
@@ -640,22 +640,22 @@
           "status": "open",
           "shares_left": 300,
           "realized": 0.0,
-          "last_price": 30.88,
-          "last_date": "2026-11-30",
-          "ret_pct": -0.0748,
-          "bench_ret": 0.0263,
-          "excess": -0.1011,
-          "hold_days": 19,
+          "last_price": 30.9,
+          "last_date": "2026-12-01",
+          "ret_pct": -0.0742,
+          "bench_ret": 0.0183,
+          "excess": -0.0925,
+          "hold_days": 20,
           "mfe": 0.0345,
           "mae": -0.1178,
           "plan_json": "{\"trade_date\": \"2026-11-02\", \"code\": \"600938\", \"name\": \"中国海油\", \"schedule\": [{\"effective\": \"2026-11-02\", \"stop\": 31.43, \"tps\": [36.67, 38.87, 44.54], \"hold\": 45}, {\"effective\": \"2026-11-04\", \"stop\": 30.48, \"tps\": [35.56, 37.7, 44.54], \"hold\": 45}, {\"effective\": \"2026-11-09\", \"stop\": 28.57, \"tps\": [33.57, 35.58, 44.54], \"hold\": 45}, {\"effective\": \"2026-11-12\", \"stop\": 27.82, \"tps\": [33.57, 35.58, 40.82], \"hold\": 45}], \"rating\": \"强推\", \"total_score\": 70.2, \"entry_mode\": \"limit\", \"entry_src\": \"secondary\", \"entry_policy\": \"secondary/ratio-v1\", \"entry_target\": 33.36, \"valid_days\": 3, \"stop_price\": 27.82, \"tp_prices\": [33.57, 35.58, 40.82], \"holding_days\": 45, \"notes\": [], \"suggestion\": {\"rating\": \"强推\", \"ratingReason\": \"油气开采龙头估值合理，契合能源板块结构性机会\", \"totalWeight\": 90, \"primaryEntry\": 33.94, \"secondaryEntry\": 33.36, \"positions\": [{\"level\": 1, \"name\": \"首档-支撑位挂单\", \"price\": 33.94, \"weight\": 30, \"trigger\": \"跌至 33.94 元（近期支撑 33.94）企稳挂单\"}, {\"level\": 2, \"name\": \"次档-稳健加仓\", \"price\": 33.36, \"weight\": 40, \"trigger\": \"缩量回踩 33.36 元（次级支撑 33.37）附近，量比<1.0、换手 3-8%\"}, {\"level\": 3, \"name\": \"末档-左侧深蹲\", \"price\": 32.47, \"weight\": 30, \"trigger\": \"跌至 32.47 元（现价下浮 7.0% 的参考位）附近企稳\"}], \"stopLoss\": 31.43, \"stopLossReason\": \"以现价下浮 8% 作为风控参考线\", \"resistance\": 44.54, \"takeProfits\": [{\"level\": 1, \"pct\": 5, \"price\": 36.67, \"reason\": \"上方首阻力 35.43，本轮按 +5% 分批减仓\"}, {\"level\": 2, \"pct\": 11.3, \"price\": 38.87, \"reason\": \"上方次阻力 35.50，本轮按 +11.3% 分批减仓\"}, {\"level\": 3, \"pct\": 27.55, \"price\": 44.54, \"reason\": \"52 周高位 (44.54)\"}], \"holdingDays\": 45, \"holdingTag\": \"中线\", \"signals\": [{\"type\": \"add\", \"title\": \"MACD 金叉\", \"condition\": \"DIF 上穿 DEA 即触发首档建仓\"}, {\"type\": \"sell\", \"title\": \"跌破止损位\", \"condition\": \"收盘价 < 31.43 立即清仓\"}, {\"type\": \"reduce\", \"title\": \"到达末档止盈目标\", \"condition\": \"价格触及 44.54 区域减仓 1/2\"}], \"mode\": \"从零建仓\", \"portfolio\": null, \"actions\": [], \"overrideApplied\": false, \"overrideNote\": null, \"overrideSource\": null, \"technicalAvailable\": true}}",
           "created_at": "2026-11-12 09:03:54",
-          "updated_at": "2026-12-01 09:33:23",
+          "updated_at": "2026-12-01 15:05:18",
           "snapshot_id": 91,
           "path_src": "daily",
           "execs": [
             {
-              "id": 454,
+              "id": 456,
               "trade_id": 805,
               "exec_date": "2026-11-03",
               "code": "600938",
@@ -665,13 +665,13 @@
               "amount": 10008.0,
               "fee": 5.1,
               "reason": "entry",
-              "created_at": "2026-11-30 15:07:13"
+              "created_at": "2026-12-01 15:05:18"
             }
           ],
           "cost": 10013.1,
-          "value": 9264.0,
-          "pnl": -749.1,
-          "pnl_pct": -0.0748119962848669
+          "value": 9270.0,
+          "pnl": -743.1,
+          "pnl_pct": -0.07421278125655395
         }
       ],
       "max_positions": 8,
@@ -683,8 +683,5 @@
     ],
     "url": "paper.html",
     "data_url": "data/paper.json"
-  },
-  "pending": [
-    "2026-12-01"
-  ]
+  }
 }

@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-01 09:33:47",
+  "updated_at": "2026-12-01 15:05:19",
   "capital": 100000.0,
-  "equity": 94551.83,
+  "equity": 94306.83,
   "cash": 69937.83,
   "open_cost": 25115.25,
-  "open_value": 24614.0,
-  "unrealized": -501.25,
+  "open_value": 24369.0,
+  "unrealized": -746.25,
   "realized": -4946.92,
-  "total_return": -0.0545,
-  "exposure": 0.2603,
+  "total_return": -0.0569,
+  "exposure": 0.2584,
   "max_positions": 8,
   "curve": [
     {
@@ -320,6 +320,16 @@
       "ret": -0.0008,
       "cum": -0.0545,
       "positions": 2
+    },
+    {
+      "date": "2026-12-01",
+      "cash": 69937.83,
+      "value": 24369.0,
+      "equity": 94306.83,
+      "pnl": -245.0,
+      "ret": -0.0026,
+      "cum": -0.0569,
+      "positions": 2
     }
   ],
   "positions": [
@@ -331,13 +341,13 @@
       "fill_price": 150.97,
       "qty": 100,
       "shares": 100,
-      "last_price": 153.5,
+      "last_price": 150.99,
       "cost": 15102.15,
-      "value": 15350.0,
-      "pnl": 247.85,
-      "pnl_pct": 0.0164,
+      "value": 15099.0,
+      "pnl": -3.15,
+      "pnl_pct": -0.0002,
       "stop_price": 135.51,
-      "ret_pct": 0.0164
+      "ret_pct": -0.0002
     },
     {
       "code": "600938",
@@ -347,16 +357,44 @@
       "fill_price": 33.36,
       "qty": 300,
       "shares": 300,
-      "last_price": 30.88,
+      "last_price": 30.9,
       "cost": 10013.1,
-      "value": 9264.0,
-      "pnl": -749.1,
-      "pnl_pct": -0.0748,
+      "value": 9270.0,
+      "pnl": -743.1,
+      "pnl_pct": -0.0742,
       "stop_price": 27.82,
-      "ret_pct": -0.0748
+      "ret_pct": -0.0742
     }
   ],
   "trades": [
+    {
+      "trade_date": "2026-12-01",
+      "code": "002916",
+      "name": "深南电路",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 235.05,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-01",
+      "code": "300308",
+      "name": "中际旭创",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 490.05,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
     {
       "trade_date": "2026-11-30",
       "code": "000333",
@@ -376,8 +414,8 @@
       "code": "300308",
       "name": "中际旭创",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 484.5,
       "fill_date": null,
       "fill_price": null,
@@ -390,8 +428,8 @@
       "code": "600066",
       "name": "宇通客车",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 29.71,
       "fill_date": null,
       "fill_price": null,
@@ -404,8 +442,8 @@
       "code": "002463",
       "name": "沪电股份",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 76.96,
       "fill_date": null,
       "fill_price": null,
@@ -432,8 +470,8 @@
       "code": "002916",
       "name": "深南电路",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 195.05,
       "fill_date": null,
       "fill_price": null,
@@ -984,8 +1022,8 @@
       "fill_date": "2026-11-05",
       "fill_price": 150.97,
       "qty": 100,
-      "ret_pct": 0.0164,
-      "hold_days": 17
+      "ret_pct": -0.0002,
+      "hold_days": 18
     },
     {
       "trade_date": "2026-11-05",
@@ -1068,8 +1106,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "ret_pct": -0.0748,
-      "hold_days": 19
+      "ret_pct": -0.0742,
+      "hold_days": 20
     },
     {
       "trade_date": "2026-11-02",
@@ -1773,13 +1811,13 @@
     }
   ],
   "stats": {
-    "orders": 101,
+    "orders": 103,
     "filled": 11,
     "open": 2,
     "closed": 9,
-    "pending": 5,
-    "expired": 85,
-    "fill_rate": 0.1089,
+    "pending": 3,
+    "expired": 89,
+    "fill_rate": 0.1068,
     "win_rate": 0.2222,
     "verdict": [
       "样本不足",
