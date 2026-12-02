@@ -9,7 +9,7 @@
     "avg_ret": 0.031,
     "med_ret": 0.0264,
     "avg_excess": 0.0184,
-    "nav": 1.0806,
+    "nav": 1.0813,
     "bench_nav": 0.9885
   },
   "picks": [
@@ -849,7 +849,7 @@
       "low": 230.78,
       "close": 247.41,
       "ret_d0": 0.0387,
-      "excess_d0": 0.026,
+      "excess_d0": 0.0261,
       "mfe_d0": 0.0387,
       "mae_d0": -0.0312,
       "ret_t1": 0.0414,
@@ -1073,8 +1073,8 @@
       "fill_date": "2026-11-05",
       "fill_price": 150.97,
       "qty": 100,
-      "last_price": 150.99,
-      "ret_pct": -0.0002,
+      "last_price": 149.8,
+      "ret_pct": -0.0081,
       "stop_price": 135.51,
       "exit_date": null,
       "exit_reason": null
@@ -1086,8 +1086,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "last_price": 30.9,
-      "ret_pct": -0.0742,
+      "last_price": 30.85,
+      "ret_pct": -0.0757,
       "stop_price": 27.82,
       "exit_date": null,
       "exit_reason": null
