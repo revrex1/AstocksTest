@@ -945,8 +945,106 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "小金属",
+      "changePct": 4.32,
+      "mainNetInflowYi": 12.9,
+      "leader": "北方稀土"
+    },
+    {
+      "name": "房地产服务",
+      "changePct": 3.79,
+      "mainNetInflowYi": 0.86,
+      "leader": "华远控股"
+    },
+    {
+      "name": "金属新材料",
+      "changePct": 3.16,
+      "mainNetInflowYi": 4.99,
+      "leader": "中科磁业"
+    },
+    {
+      "name": "普钢",
+      "changePct": 2.04,
+      "mainNetInflowYi": 1.79,
+      "leader": "包钢股份"
+    },
+    {
+      "name": "焦炭Ⅱ",
+      "changePct": 1.21,
+      "mainNetInflowYi": -0.03,
+      "leader": "陕西黑猫"
+    },
+    {
+      "name": "房地产开发",
+      "changePct": 1.15,
+      "mainNetInflowYi": 5.82,
+      "leader": "*ST华幸"
+    },
+    {
+      "name": "航运港口",
+      "changePct": 1.01,
+      "mainNetInflowYi": 0.34,
+      "leader": "中远海能"
+    },
+    {
+      "name": "能源金属",
+      "changePct": 0.9,
+      "mainNetInflowYi": -0.23,
+      "leader": "寒锐钴业"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -27.17,
+      "mainNetInflow5dYi": 54.07
+    },
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": -0.02,
+      "mainNetInflow5dYi": 6.04
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": -5.6,
+      "mainNetInflow5dYi": 23.65
+    },
+    "600600": {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "mainNetInflowYi": 0.22,
+      "mainNetInflow5dYi": 0.15
+    },
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": 0.15,
+      "mainNetInflow5dYi": -0.15
+    },
+    "002371": {
+      "code": "002371",
+      "name": "北方华创",
+      "mainNetInflowYi": -4.9,
+      "mainNetInflow5dYi": 3.8
+    },
+    "300059": {
+      "code": "300059",
+      "name": "东方财富",
+      "mainNetInflowYi": -6.03,
+      "mainNetInflow5dYi": -5.1
+    },
+    "300124": {
+      "code": "300124",
+      "name": "汇川技术",
+      "mainNetInflowYi": -0.9,
+      "mainNetInflow5dYi": -0.39
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
