@@ -956,8 +956,106 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "黑色家电",
+      "changePct": 5.51,
+      "mainNetInflowYi": 8.95,
+      "leader": "四川长虹"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "changePct": 5.51,
+      "mainNetInflowYi": 33.17,
+      "leader": "飞利信"
+    },
+    {
+      "name": "航天装备Ⅱ",
+      "changePct": 4.11,
+      "mainNetInflowYi": 3.64,
+      "leader": "航天环宇"
+    },
+    {
+      "name": "军工电子Ⅱ",
+      "changePct": 3.82,
+      "mainNetInflowYi": 9.7,
+      "leader": "智明达"
+    },
+    {
+      "name": "元件",
+      "changePct": 3.53,
+      "mainNetInflowYi": 12.21,
+      "leader": "方邦股份"
+    },
+    {
+      "name": "软件开发",
+      "changePct": 3.12,
+      "mainNetInflowYi": 18.27,
+      "leader": "创意信息"
+    },
+    {
+      "name": "其他电子Ⅱ",
+      "changePct": 2.86,
+      "mainNetInflowYi": 4.18,
+      "leader": "深圳华强"
+    },
+    {
+      "name": "计算机设备",
+      "changePct": 2.73,
+      "mainNetInflowYi": -1.32,
+      "leader": "中威电子"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -13.26,
+      "mainNetInflow5dYi": 15.04
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": -4.08,
+      "mainNetInflow5dYi": 1.86
+    },
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": 7.73,
+      "mainNetInflow5dYi": 4.21
+    },
+    "300628": {
+      "code": "300628",
+      "name": "亿联网络",
+      "mainNetInflowYi": 0.02,
+      "mainNetInflow5dYi": 0.01
+    },
+    "000792": {
+      "code": "000792",
+      "name": "盐湖股份",
+      "mainNetInflowYi": 0.57,
+      "mainNetInflow5dYi": 0.72
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": 0.68,
+      "mainNetInflow5dYi": 15.22
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": 0.05,
+      "mainNetInflow5dYi": 4.83
+    },
+    "600887": {
+      "code": "600887",
+      "name": "伊利股份",
+      "mainNetInflowYi": 2.08,
+      "mainNetInflow5dYi": -7.13
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
