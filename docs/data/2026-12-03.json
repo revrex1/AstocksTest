@@ -948,8 +948,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "化学制品",
+      "changePct": 2.62,
+      "mainNetInflowYi": 17.06,
+      "leader": "正丹股份"
+    },
+    {
+      "name": "电子化学品Ⅱ",
+      "changePct": 2.34,
+      "mainNetInflowYi": 13.64,
+      "leader": "华特气体"
+    },
+    {
+      "name": "贵金属",
+      "changePct": 2.23,
+      "mainNetInflowYi": 5.35,
+      "leader": "晓程科技"
+    },
+    {
+      "name": "综合Ⅱ",
+      "changePct": 2.11,
+      "mainNetInflowYi": 2.16,
+      "leader": "亚联发展"
+    },
+    {
+      "name": "饰品",
+      "changePct": 2.1,
+      "mainNetInflowYi": 0.5,
+      "leader": "金一文化"
+    },
+    {
+      "name": "地面兵装Ⅱ",
+      "changePct": 2.08,
+      "mainNetInflowYi": 2.1,
+      "leader": "光电股份"
+    },
+    {
+      "name": "橡胶",
+      "changePct": 1.73,
+      "mainNetInflowYi": 0.65,
+      "leader": "永东股份"
+    },
+    {
+      "name": "软件开发",
+      "changePct": 1.72,
+      "mainNetInflowYi": -2.3,
+      "leader": "纬德信息"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -15.78,
+      "mainNetInflow5dYi": 6.51,
+      "mainNetInflow10dYi": 47.16
+    },
+    "601600": {
+      "code": "601600",
+      "name": "中国铝业",
+      "mainNetInflowYi": 0.44,
+      "mainNetInflow5dYi": 5.4,
+      "mainNetInflow10dYi": 3.03
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": 2.47,
+      "mainNetInflow5dYi": -0.52,
+      "mainNetInflow10dYi": 7.35
+    },
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": -0.28,
+      "mainNetInflow5dYi": -0.43,
+      "mainNetInflow10dYi": -0.78
+    },
+    "601168": {
+      "code": "601168",
+      "name": "西部矿业",
+      "mainNetInflowYi": 0.88,
+      "mainNetInflow5dYi": 3.72,
+      "mainNetInflow10dYi": 3.18
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": -1.74,
+      "mainNetInflow5dYi": -7.21,
+      "mainNetInflow10dYi": -2.94
+    },
+    "002594": {
+      "code": "002594",
+      "name": "比亚迪",
+      "mainNetInflowYi": -1.69,
+      "mainNetInflow5dYi": -13.86,
+      "mainNetInflow10dYi": -30.97
+    },
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": -2.64,
+      "mainNetInflow5dYi": 5.36,
+      "mainNetInflow10dYi": 18.0
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
