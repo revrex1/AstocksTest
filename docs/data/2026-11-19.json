@@ -1032,14 +1032,27 @@
   },
   "paper_holdings": [
     {
+      "code": "603259",
+      "name": "药明康德",
+      "rating": "强推",
+      "fill_date": "2026-12-09",
+      "fill_price": 149.69,
+      "qty": 100,
+      "last_price": 149.66,
+      "ret_pct": -0.0005,
+      "stop_price": 139.5,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
       "code": "601168",
       "name": "西部矿业",
       "rating": "强推",
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "last_price": 25.92,
-      "ret_pct": 0.0557,
+      "last_price": 25.8,
+      "ret_pct": 0.0508,
       "stop_price": 23.61,
       "exit_date": null,
       "exit_reason": null
@@ -1051,8 +1064,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "last_price": 7.8,
-      "ret_pct": 0.0258,
+      "last_price": 7.92,
+      "ret_pct": 0.0416,
       "stop_price": 7.24,
       "exit_date": null,
       "exit_reason": null
@@ -1064,8 +1077,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "last_price": 30.03,
-      "ret_pct": -0.1003,
+      "last_price": 30.4,
+      "ret_pct": -0.0892,
       "stop_price": 27.82,
       "exit_date": null,
       "exit_reason": null
