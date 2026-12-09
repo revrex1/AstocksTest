@@ -915,8 +915,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "航海装备Ⅱ",
+      "changePct": 1.94,
+      "mainNetInflowYi": 1.08,
+      "leader": "松发股份"
+    },
+    {
+      "name": "油服工程",
+      "changePct": 1.91,
+      "mainNetInflowYi": -0.1,
+      "leader": "海油工程"
+    },
+    {
+      "name": "计算机设备",
+      "changePct": 1.61,
+      "mainNetInflowYi": 17.23,
+      "leader": "飞天诚信"
+    },
+    {
+      "name": "家电零部件Ⅱ",
+      "changePct": 1.4,
+      "mainNetInflowYi": 2.19,
+      "leader": "同星科技"
+    },
+    {
+      "name": "旅游及景区",
+      "changePct": 1.39,
+      "mainNetInflowYi": 1.68,
+      "leader": "西藏旅游"
+    },
+    {
+      "name": "电机Ⅱ",
+      "changePct": 1.22,
+      "mainNetInflowYi": 2.31,
+      "leader": "迪贝电气"
+    },
+    {
+      "name": "工程机械",
+      "changePct": 0.99,
+      "mainNetInflowYi": -0.73,
+      "leader": "恒立液压"
+    },
+    {
+      "name": "白酒Ⅱ",
+      "changePct": 0.78,
+      "mainNetInflowYi": -4.48,
+      "leader": "洋河股份"
+    }
+  ],
+  "fundflow": {
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": 0.06,
+      "mainNetInflow5dYi": 3.39,
+      "mainNetInflow10dYi": 3.81
+    },
+    "000568": {
+      "code": "000568",
+      "name": "泸州老窖",
+      "mainNetInflowYi": -0.48,
+      "mainNetInflow5dYi": 0.59,
+      "mainNetInflow10dYi": -0.5
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": -8.15,
+      "mainNetInflow5dYi": 3.95,
+      "mainNetInflow10dYi": 10.66
+    },
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -6.72,
+      "mainNetInflow5dYi": -67.05,
+      "mainNetInflow10dYi": -52.01
+    },
+    "000792": {
+      "code": "000792",
+      "name": "盐湖股份",
+      "mainNetInflowYi": -0.97,
+      "mainNetInflow5dYi": 0.3,
+      "mainNetInflow10dYi": 1.02
+    },
+    "600519": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "mainNetInflowYi": -1.88,
+      "mainNetInflow5dYi": 5.12,
+      "mainNetInflow10dYi": 5.06
+    },
+    "000963": {
+      "code": "000963",
+      "name": "华东医药",
+      "mainNetInflowYi": -0.19,
+      "mainNetInflow5dYi": -0.34,
+      "mainNetInflow10dYi": -1.29
+    },
+    "600600": {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "mainNetInflowYi": -0.32,
+      "mainNetInflow5dYi": -0.46,
+      "mainNetInflow10dYi": -0.17
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
