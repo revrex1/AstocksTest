@@ -947,8 +947,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "旅游及景区",
+      "changePct": 6.32,
+      "mainNetInflowYi": 5.33,
+      "leader": "西域旅游"
+    },
+    {
+      "name": "酒店餐饮",
+      "changePct": 5.28,
+      "mainNetInflowYi": 0.71,
+      "leader": "西安饮食"
+    },
+    {
+      "name": "专业连锁Ⅱ",
+      "changePct": 4.36,
+      "mainNetInflowYi": 0.94,
+      "leader": "孩子王"
+    },
+    {
+      "name": "休闲食品",
+      "changePct": 3.93,
+      "mainNetInflowYi": 0.33,
+      "leader": "立高食品"
+    },
+    {
+      "name": "化妆品",
+      "changePct": 3.91,
+      "mainNetInflowYi": 0.36,
+      "leader": "上海家化"
+    },
+    {
+      "name": "食品加工",
+      "changePct": 3.19,
+      "mainNetInflowYi": 0.22,
+      "leader": "青海春天"
+    },
+    {
+      "name": "房地产服务",
+      "changePct": 3.16,
+      "mainNetInflowYi": 0.7,
+      "leader": "*ST皇庭"
+    },
+    {
+      "name": "小家电",
+      "changePct": 3.14,
+      "mainNetInflowYi": 0.93,
+      "leader": "石头科技"
+    }
+  ],
+  "fundflow": {
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": -0.23,
+      "mainNetInflow5dYi": -8.76,
+      "mainNetInflow10dYi": 6.92
+    },
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": 0.6,
+      "mainNetInflow5dYi": -21.67,
+      "mainNetInflow10dYi": -16.31
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": -2.64,
+      "mainNetInflow5dYi": -2.64,
+      "mainNetInflow10dYi": 4.23
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": 0.63,
+      "mainNetInflow5dYi": -27.99,
+      "mainNetInflow10dYi": -7.48
+    },
+    "000568": {
+      "code": "000568",
+      "name": "泸州老窖",
+      "mainNetInflowYi": 1.26,
+      "mainNetInflow5dYi": -1.33,
+      "mainNetInflow10dYi": -1.75
+    },
+    "002415": {
+      "code": "002415",
+      "name": "海康威视",
+      "mainNetInflowYi": 0.63,
+      "mainNetInflow5dYi": 1.37,
+      "mainNetInflow10dYi": -2.91
+    },
+    "600519": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "mainNetInflowYi": 1.51,
+      "mainNetInflow5dYi": 4.87,
+      "mainNetInflow10dYi": -0.18
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": 2.43,
+      "mainNetInflow5dYi": -4.83,
+      "mainNetInflow10dYi": 1.09
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
