@@ -952,8 +952,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "小家电",
+      "changePct": 4.87,
+      "mainNetInflowYi": -9.24,
+      "leader": "欧圣电气"
+    },
+    {
+      "name": "厨卫电器",
+      "changePct": 4.69,
+      "mainNetInflowYi": 0.26,
+      "leader": "老板电器"
+    },
+    {
+      "name": "渔业",
+      "changePct": 3.87,
+      "mainNetInflowYi": 1.64,
+      "leader": "好当家"
+    },
+    {
+      "name": "旅游及景区",
+      "changePct": 2.98,
+      "mainNetInflowYi": -1.35,
+      "leader": "曲江文旅"
+    },
+    {
+      "name": "航空机场",
+      "changePct": 2.27,
+      "mainNetInflowYi": 3.43,
+      "leader": "吉祥航空"
+    },
+    {
+      "name": "酒店餐饮",
+      "changePct": 2.27,
+      "mainNetInflowYi": 1.0,
+      "leader": "西安饮食"
+    },
+    {
+      "name": "摩托车及其他",
+      "changePct": 2.13,
+      "mainNetInflowYi": -0.07,
+      "leader": "ST中路"
+    },
+    {
+      "name": "影视院线",
+      "changePct": 1.97,
+      "mainNetInflowYi": 2.68,
+      "leader": "横店影视"
+    }
+  ],
+  "fundflow": {
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": 0.02,
+      "mainNetInflow5dYi": 2.88,
+      "mainNetInflow10dYi": 0.74
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": -2.03,
+      "mainNetInflow5dYi": -22.65,
+      "mainNetInflow10dYi": -12.63
+    },
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": -2.13,
+      "mainNetInflow5dYi": -18.43,
+      "mainNetInflow10dYi": -17.18
+    },
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": -0.54,
+      "mainNetInflow5dYi": -5.54,
+      "mainNetInflow10dYi": 5.66
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": -6.55,
+      "mainNetInflow5dYi": -6.62,
+      "mainNetInflow10dYi": -2.98
+    },
+    "600519": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "mainNetInflowYi": -0.82,
+      "mainNetInflow5dYi": 7.99,
+      "mainNetInflow10dYi": -1.48
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": -0.69,
+      "mainNetInflow5dYi": -2.8,
+      "mainNetInflow10dYi": 2.83
+    },
+    "300628": {
+      "code": "300628",
+      "name": "亿联网络",
+      "mainNetInflowYi": 0.03,
+      "mainNetInflow5dYi": -1.12,
+      "mainNetInflow10dYi": -1.38
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
