@@ -1039,8 +1039,8 @@
       "fill_date": "2026-12-09",
       "fill_price": 149.69,
       "qty": 100,
-      "last_price": 147.18,
-      "ret_pct": -0.0171,
+      "last_price": 148.12,
+      "ret_pct": -0.0108,
       "stop_price": 132.87,
       "exit_date": null,
       "exit_reason": null
@@ -1052,8 +1052,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "last_price": 26.22,
-      "ret_pct": 0.0679,
+      "last_price": 25.68,
+      "ret_pct": 0.0459,
       "stop_price": 23.61,
       "exit_date": null,
       "exit_reason": null
@@ -1065,8 +1065,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "last_price": 7.92,
-      "ret_pct": 0.0416,
+      "last_price": 7.75,
+      "ret_pct": 0.0192,
       "stop_price": 7.24,
       "exit_date": null,
       "exit_reason": null
@@ -1078,8 +1078,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "last_price": 29.92,
-      "ret_pct": -0.1036,
+      "last_price": 28.82,
+      "ret_pct": -0.1365,
       "stop_price": 27.82,
       "exit_date": null,
       "exit_reason": null
