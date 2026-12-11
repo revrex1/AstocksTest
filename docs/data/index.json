@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10 15:22:37",
+  "updated_at": "2026-12-11 09:32:43",
   "source": "live",
   "bench": {
     "code": "sh000300",
     "name": "沪深300"
   },
-  "latest": "2026-12-10",
-  "count": 38,
+  "latest": "2026-12-11",
+  "count": 39,
   "dates": [
     "2026-10-19",
     "2026-10-20",
@@ -45,7 +45,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "summary": {
     "nav": 1.0348,
@@ -555,6 +556,19 @@
       "nav": 1.0348,
       "bench_nav": 0.9651,
       "provisional": false
+    },
+    {
+      "date": "2026-12-11",
+      "picks": 8,
+      "strong": 4,
+      "watch": 4,
+      "win_rate": null,
+      "avg_ret": null,
+      "avg_excess": null,
+      "bench_pct": -0.0128,
+      "nav": null,
+      "bench_nav": null,
+      "provisional": true
     }
   ],
   "layers": {
@@ -808,7 +822,7 @@
           "mae": -0.0393,
           "plan_json": "{\"trade_date\": \"2026-12-09\", \"code\": \"603259\", \"name\": \"药明康德\", \"schedule\": [{\"effective\": \"2026-12-09\", \"stop\": 139.5, \"tps\": [162.75, 172.52, 182.87], \"hold\": 45}, {\"effective\": \"2026-12-10\", \"stop\": 132.87, \"tps\": [155.01, 164.31, 174.17], \"hold\": 45}], \"rating\": \"强推\", \"total_score\": 67.1, \"entry_mode\": \"limit\", \"entry_src\": \"secondary\", \"entry_policy\": \"secondary/ratio-v1\", \"entry_target\": 149.69, \"valid_days\": 3, \"stop_price\": 132.87, \"tp_prices\": [155.01, 164.31, 174.17], \"holding_days\": 45, \"notes\": [], \"suggestion\": {\"rating\": \"强推\", \"ratingReason\": \"CXO龙头净利高增，契合医药民生支持方向\", \"totalWeight\": 70, \"primaryEntry\": 155, \"secondaryEntry\": 149.69, \"positions\": [{\"level\": 1, \"name\": \"首档-放量突破\", \"price\": 155, \"weight\": 30, \"trigger\": \"量比 2.99 配合站上 MA10(151.12)，155.00 元突破即追\"}, {\"level\": 2, \"name\": \"次档-稳健加仓\", \"price\": 149.69, \"weight\": 40, \"trigger\": \"缩量回踩 149.69 元（次级支撑 149.70）附近，量比<1.0、换手 3-8%\"}, {\"level\": 3, \"name\": \"末档-左侧深蹲\", \"price\": 144.15, \"weight\": 30, \"trigger\": \"跌至 144.15 元（现价下浮 7.0% 的参考位）附近企稳\"}], \"stopLoss\": 139.5, \"stopLossReason\": \"以现价下浮 8% 作为风控参考线\", \"resistance\": 182.87, \"takeProfits\": [{\"level\": 1, \"pct\": 5, \"price\": 162.75, \"reason\": \"上方首阻力 155.98，本轮按 +5% 分批减仓\"}, {\"level\": 2, \"pct\": 11.3, \"price\": 172.52, \"reason\": \"上方次阻力 157.78，本轮按 +11.3% 分批减仓\"}, {\"level\": 3, \"pct\": 17.98, \"price\": 182.87, \"reason\": \"52 周高位 (173.60)\"}], \"holdingDays\": 45, \"holdingTag\": \"中线\", \"signals\": [{\"type\": \"add\", \"title\": \"均线多头排列确立\", \"condition\": \"MA5>MA10>MA20>MA60 全部满足时加仓 2 档\"}, {\"type\": \"add\", \"title\": \"MACD 金叉\", \"condition\": \"DIF 上穿 DEA 即触发首档建仓\"}, {\"type\": \"sell\", \"title\": \"跌破止损位\", \"condition\": \"收盘价 < 139.50 立即清仓\"}, {\"type\": \"reduce\", \"title\": \"到达末档止盈目标\", \"condition\": \"价格触及 182.87 区域减仓 1/2\"}], \"mode\": \"从零建仓\", \"portfolio\": null, \"actions\": [], \"overrideApplied\": false, \"overrideNote\": null, \"overrideSource\": null, \"technicalAvailable\": true}}",
           "created_at": "2026-12-09 15:07:28",
-          "updated_at": "2026-12-10 15:22:37",
+          "updated_at": "2026-12-11 09:32:43",
           "snapshot_id": 299,
           "path_src": "daily",
           "execs": [
@@ -868,7 +882,7 @@
           "mae": -0.1178,
           "plan_json": "{\"trade_date\": \"2026-11-02\", \"code\": \"600938\", \"name\": \"中国海油\", \"schedule\": [{\"effective\": \"2026-11-02\", \"stop\": 31.43, \"tps\": [36.67, 38.87, 44.54], \"hold\": 45}, {\"effective\": \"2026-11-04\", \"stop\": 30.48, \"tps\": [35.56, 37.7, 44.54], \"hold\": 45}, {\"effective\": \"2026-11-09\", \"stop\": 28.57, \"tps\": [33.57, 35.58, 44.54], \"hold\": 45}, {\"effective\": \"2026-11-12\", \"stop\": 27.82, \"tps\": [33.57, 35.58, 40.82], \"hold\": 45}], \"rating\": \"强推\", \"total_score\": 70.2, \"entry_mode\": \"limit\", \"entry_src\": \"secondary\", \"entry_policy\": \"secondary/ratio-v1\", \"entry_target\": 33.36, \"valid_days\": 3, \"stop_price\": 27.82, \"tp_prices\": [33.57, 35.58, 40.82], \"holding_days\": 45, \"notes\": [], \"suggestion\": {\"rating\": \"强推\", \"ratingReason\": \"油气开采龙头估值合理，契合能源板块结构性机会\", \"totalWeight\": 90, \"primaryEntry\": 33.94, \"secondaryEntry\": 33.36, \"positions\": [{\"level\": 1, \"name\": \"首档-支撑位挂单\", \"price\": 33.94, \"weight\": 30, \"trigger\": \"跌至 33.94 元（近期支撑 33.94）企稳挂单\"}, {\"level\": 2, \"name\": \"次档-稳健加仓\", \"price\": 33.36, \"weight\": 40, \"trigger\": \"缩量回踩 33.36 元（次级支撑 33.37）附近，量比<1.0、换手 3-8%\"}, {\"level\": 3, \"name\": \"末档-左侧深蹲\", \"price\": 32.47, \"weight\": 30, \"trigger\": \"跌至 32.47 元（现价下浮 7.0% 的参考位）附近企稳\"}], \"stopLoss\": 31.43, \"stopLossReason\": \"以现价下浮 8% 作为风控参考线\", \"resistance\": 44.54, \"takeProfits\": [{\"level\": 1, \"pct\": 5, \"price\": 36.67, \"reason\": \"上方首阻力 35.43，本轮按 +5% 分批减仓\"}, {\"level\": 2, \"pct\": 11.3, \"price\": 38.87, \"reason\": \"上方次阻力 35.50，本轮按 +11.3% 分批减仓\"}, {\"level\": 3, \"pct\": 27.55, \"price\": 44.54, \"reason\": \"52 周高位 (44.54)\"}], \"holdingDays\": 45, \"holdingTag\": \"中线\", \"signals\": [{\"type\": \"add\", \"title\": \"MACD 金叉\", \"condition\": \"DIF 上穿 DEA 即触发首档建仓\"}, {\"type\": \"sell\", \"title\": \"跌破止损位\", \"condition\": \"收盘价 < 31.43 立即清仓\"}, {\"type\": \"reduce\", \"title\": \"到达末档止盈目标\", \"condition\": \"价格触及 44.54 区域减仓 1/2\"}], \"mode\": \"从零建仓\", \"portfolio\": null, \"actions\": [], \"overrideApplied\": false, \"overrideNote\": null, \"overrideSource\": null, \"technicalAvailable\": true}}",
           "created_at": "2026-11-12 09:03:54",
-          "updated_at": "2026-12-10 15:22:37",
+          "updated_at": "2026-12-11 09:32:40",
           "snapshot_id": 91,
           "path_src": "daily",
           "execs": [
@@ -901,5 +915,8 @@
     ],
     "url": "paper.html",
     "data_url": "data/paper.json"
-  }
+  },
+  "pending": [
+    "2026-12-11"
+  ]
 }
