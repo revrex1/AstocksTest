@@ -938,8 +938,106 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "乘用车",
+      "changePct": 4.35,
+      "mainNetInflowYi": 14.18,
+      "leader": "长城汽车"
+    },
+    {
+      "name": "焦炭Ⅱ",
+      "changePct": 3.08,
+      "mainNetInflowYi": 2.36,
+      "leader": "安泰集团"
+    },
+    {
+      "name": "基础建设",
+      "changePct": 2.82,
+      "mainNetInflowYi": 7.0,
+      "leader": "中国电建"
+    },
+    {
+      "name": "饰品",
+      "changePct": 2.68,
+      "mainNetInflowYi": 0.23,
+      "leader": "周大生"
+    },
+    {
+      "name": "房屋建设Ⅱ",
+      "changePct": 2.52,
+      "mainNetInflowYi": 1.91,
+      "leader": "宁波建工"
+    },
+    {
+      "name": "服装家纺",
+      "changePct": 2.47,
+      "mainNetInflowYi": 0.09,
+      "leader": "扬州金泉"
+    },
+    {
+      "name": "中药Ⅱ",
+      "changePct": 2.36,
+      "mainNetInflowYi": -0.39,
+      "leader": "济川药业"
+    },
+    {
+      "name": "动物保健Ⅱ",
+      "changePct": 2.21,
+      "mainNetInflowYi": 0.09,
+      "leader": "生物股份"
+    }
+  ],
+  "fundflow": {
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": -0.23,
+      "mainNetInflow5dYi": -13.24
+    },
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": 1.19,
+      "mainNetInflow5dYi": -5.35
+    },
+    "000568": {
+      "code": "000568",
+      "name": "泸州老窖",
+      "mainNetInflowYi": 0.4,
+      "mainNetInflow5dYi": -0.24
+    },
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": 1.29,
+      "mainNetInflow5dYi": 1.48
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": 3.85,
+      "mainNetInflow5dYi": 13.07
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": -0.34,
+      "mainNetInflow5dYi": -15.36
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": 0.57,
+      "mainNetInflow5dYi": -12.96
+    },
+    "300628": {
+      "code": "300628",
+      "name": "亿联网络",
+      "mainNetInflowYi": -0.27,
+      "mainNetInflow5dYi": -0.82
+    }
+  },
   "paper_holdings": [
     {
       "code": "603259",
