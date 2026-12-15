@@ -1039,14 +1039,27 @@
   },
   "paper_holdings": [
     {
+      "code": "002916",
+      "name": "深南电路",
+      "rating": "强推",
+      "fill_date": "2026-12-15",
+      "fill_price": 215.64,
+      "qty": 100,
+      "last_price": 221.27,
+      "ret_pct": 0.0258,
+      "stop_price": 204.3,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
       "code": "603259",
       "name": "药明康德",
       "rating": "强推",
       "fill_date": "2026-12-09",
       "fill_price": 149.69,
       "qty": 100,
-      "last_price": 147.61,
-      "ret_pct": -0.0142,
+      "last_price": 146.35,
+      "ret_pct": -0.0226,
       "stop_price": 132.87,
       "exit_date": null,
       "exit_reason": null
@@ -1058,8 +1071,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "last_price": 25.68,
-      "ret_pct": 0.0459,
+      "last_price": 25.25,
+      "ret_pct": 0.0284,
       "stop_price": 23.61,
       "exit_date": null,
       "exit_reason": null
@@ -1071,8 +1084,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "last_price": 7.91,
-      "ret_pct": 0.0403,
+      "last_price": 7.82,
+      "ret_pct": 0.0284,
       "stop_price": 7.24,
       "exit_date": null,
       "exit_reason": null
@@ -1084,9 +1097,9 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "last_price": 29.26,
-      "ret_pct": -0.1233,
-      "stop_price": 27.82,
+      "last_price": 29.4,
+      "ret_pct": -0.1192,
+      "stop_price": 26.87,
       "exit_date": null,
       "exit_reason": null
     }
