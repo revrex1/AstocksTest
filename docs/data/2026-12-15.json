@@ -938,8 +938,106 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "摩托车及其他",
+      "changePct": 4.05,
+      "mainNetInflowYi": -0.64,
+      "leader": "春风动力"
+    },
+    {
+      "name": "电机Ⅱ",
+      "changePct": 2.49,
+      "mainNetInflowYi": 4.43,
+      "leader": "华阳智能"
+    },
+    {
+      "name": "燃气Ⅱ",
+      "changePct": 1.97,
+      "mainNetInflowYi": 3.3,
+      "leader": "德龙汇能"
+    },
+    {
+      "name": "半导体",
+      "changePct": 1.77,
+      "mainNetInflowYi": 40.28,
+      "leader": "台基股份"
+    },
+    {
+      "name": "电子化学品Ⅱ",
+      "changePct": 1.61,
+      "mainNetInflowYi": -0.92,
+      "leader": "菲沃泰"
+    },
+    {
+      "name": "自动化设备",
+      "changePct": 1.49,
+      "mainNetInflowYi": 10.3,
+      "leader": "华昌达"
+    },
+    {
+      "name": "汽车零部件",
+      "changePct": 1.47,
+      "mainNetInflowYi": 10.77,
+      "leader": "纳百川"
+    },
+    {
+      "name": "通用设备",
+      "changePct": 1.12,
+      "mainNetInflowYi": -6.01,
+      "leader": "精测电子"
+    }
+  ],
+  "fundflow": {
+    "600938": {
+      "code": "600938",
+      "name": "中国海油",
+      "mainNetInflowYi": 0.61,
+      "mainNetInflow5dYi": -8.48
+    },
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": 0.44,
+      "mainNetInflow5dYi": 1.52
+    },
+    "600276": {
+      "code": "600276",
+      "name": "恒瑞医药",
+      "mainNetInflowYi": -1.51,
+      "mainNetInflow5dYi": 0.29
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": -1.36,
+      "mainNetInflow5dYi": -6.0
+    },
+    "000792": {
+      "code": "000792",
+      "name": "盐湖股份",
+      "mainNetInflowYi": 0.3,
+      "mainNetInflow5dYi": 0.59
+    },
+    "300628": {
+      "code": "300628",
+      "name": "亿联网络",
+      "mainNetInflowYi": -0.04,
+      "mainNetInflow5dYi": -1.04
+    },
+    "600415": {
+      "code": "600415",
+      "name": "小商品城",
+      "mainNetInflowYi": -0.39,
+      "mainNetInflow5dYi": -0.93
+    },
+    "300124": {
+      "code": "300124",
+      "name": "汇川技术",
+      "mainNetInflowYi": 0.73,
+      "mainNetInflow5dYi": 1.94
+    }
+  },
   "paper_holdings": [
     {
       "code": "002916",
