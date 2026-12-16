@@ -946,8 +946,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "通信设备",
+      "changePct": 3.44,
+      "mainNetInflowYi": 59.35,
+      "leader": "兆龙互连"
+    },
+    {
+      "name": "电机Ⅱ",
+      "changePct": 2.46,
+      "mainNetInflowYi": 4.74,
+      "leader": "鸣志电器"
+    },
+    {
+      "name": "自动化设备",
+      "changePct": 2.18,
+      "mainNetInflowYi": 12.81,
+      "leader": "猎奇智能"
+    },
+    {
+      "name": "家电零部件Ⅱ",
+      "changePct": 2.05,
+      "mainNetInflowYi": 7.94,
+      "leader": "同星科技"
+    },
+    {
+      "name": "能源金属",
+      "changePct": 1.72,
+      "mainNetInflowYi": 6.0,
+      "leader": "永杉锂业"
+    },
+    {
+      "name": "医疗服务",
+      "changePct": 1.6,
+      "mainNetInflowYi": 1.68,
+      "leader": "康龙化成"
+    },
+    {
+      "name": "消费电子",
+      "changePct": 1.59,
+      "mainNetInflowYi": 22.72,
+      "leader": "国光电器"
+    },
+    {
+      "name": "煤炭开采",
+      "changePct": 1.4,
+      "mainNetInflowYi": 0.9,
+      "leader": "晋控煤业"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": 19.79,
+      "mainNetInflow5dYi": 12.83,
+      "mainNetInflow10dYi": -54.21
+    },
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": 0.02,
+      "mainNetInflow5dYi": 0.15,
+      "mainNetInflow10dYi": 0.59
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": 2.24,
+      "mainNetInflow5dYi": 14.19,
+      "mainNetInflow10dYi": -4.94
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": -1.41,
+      "mainNetInflow5dYi": -2.54,
+      "mainNetInflow10dYi": -2.32
+    },
+    "300124": {
+      "code": "300124",
+      "name": "汇川技术",
+      "mainNetInflowYi": 1.58,
+      "mainNetInflow5dYi": 2.62,
+      "mainNetInflow10dYi": 0.03
+    },
+    "600415": {
+      "code": "600415",
+      "name": "小商品城",
+      "mainNetInflowYi": -0.57,
+      "mainNetInflow5dYi": -1.26,
+      "mainNetInflow10dYi": -1.57
+    },
+    "002415": {
+      "code": "002415",
+      "name": "海康威视",
+      "mainNetInflowYi": 0.1,
+      "mainNetInflow5dYi": 1.15,
+      "mainNetInflow10dYi": 0.73
+    },
+    "600276": {
+      "code": "600276",
+      "name": "恒瑞医药",
+      "mainNetInflowYi": -0.14,
+      "mainNetInflow5dYi": -1.48,
+      "mainNetInflow10dYi": -1.53
+    }
+  },
   "paper_holdings": [
     {
       "code": "000568",
