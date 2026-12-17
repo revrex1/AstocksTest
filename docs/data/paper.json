@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17 09:35:39",
+  "updated_at": "2026-12-17 15:05:29",
   "capital": 100000.0,
-  "equity": 93687.29,
-  "cash": 32810.29,
-  "open_cost": 60906.61,
-  "open_value": 60877.0,
-  "unrealized": -29.61,
+  "equity": 94054.2,
+  "cash": 23365.2,
+  "open_cost": 70351.7,
+  "open_value": 70689.0,
+  "unrealized": 337.3,
   "realized": -6283.1,
-  "total_return": -0.0631,
-  "exposure": 0.6498,
+  "total_return": -0.0595,
+  "exposure": 0.7516,
   "max_positions": 8,
   "curve": [
     {
@@ -440,6 +440,16 @@
       "ret": -0.0083,
       "cum": -0.0631,
       "positions": 6
+    },
+    {
+      "date": "2026-12-17",
+      "cash": 23365.2,
+      "value": 70689.0,
+      "equity": 94054.2,
+      "pnl": 366.91,
+      "ret": 0.0039,
+      "cum": -0.0595,
+      "positions": 7
     }
   ],
   "positions": [
@@ -451,13 +461,13 @@
       "fill_price": 74.94,
       "qty": 100,
       "shares": 100,
-      "last_price": 79.53,
+      "last_price": 82.63,
       "cost": 7499.07,
-      "value": 7953.0,
-      "pnl": 453.93,
-      "pnl_pct": 0.0605,
+      "value": 8263.0,
+      "pnl": 763.93,
+      "pnl_pct": 0.1019,
       "stop_price": 72.1,
-      "ret_pct": 0.0605
+      "ret_pct": 0.1019
     },
     {
       "code": "601168",
@@ -467,13 +477,13 @@
       "fill_price": 24.54,
       "qty": 400,
       "shares": 400,
-      "last_price": 25.26,
+      "last_price": 26.09,
       "cost": 9821.1,
-      "value": 10104.0,
-      "pnl": 282.9,
-      "pnl_pct": 0.0288,
+      "value": 10436.0,
+      "pnl": 614.9,
+      "pnl_pct": 0.0626,
       "stop_price": 23.61,
-      "ret_pct": 0.0288
+      "ret_pct": 0.0626
     },
     {
       "code": "601600",
@@ -483,29 +493,13 @@
       "fill_price": 7.6,
       "qty": 1300,
       "shares": 1300,
-      "last_price": 7.77,
+      "last_price": 7.78,
       "cost": 9885.1,
-      "value": 10101.0,
-      "pnl": 215.9,
-      "pnl_pct": 0.0218,
+      "value": 10114.0,
+      "pnl": 228.9,
+      "pnl_pct": 0.0232,
       "stop_price": 7.24,
-      "ret_pct": 0.0218
-    },
-    {
-      "code": "000568",
-      "name": "泸州老窖",
-      "rating": "强推",
-      "fill_date": "2026-12-16",
-      "fill_price": 87.09,
-      "qty": 100,
-      "shares": 100,
-      "last_price": 88.37,
-      "cost": 8714.09,
-      "value": 8837.0,
-      "pnl": 122.91,
-      "pnl_pct": 0.0141,
-      "stop_price": 84.35,
-      "ret_pct": 0.0141
+      "ret_pct": 0.0232
     },
     {
       "code": "603259",
@@ -515,13 +509,45 @@
       "fill_price": 149.69,
       "qty": 100,
       "shares": 100,
-      "last_price": 150.5,
+      "last_price": 150.7,
       "cost": 14974.15,
-      "value": 15050.0,
-      "pnl": 75.85,
-      "pnl_pct": 0.0051,
+      "value": 15070.0,
+      "pnl": 95.85,
+      "pnl_pct": 0.0064,
       "stop_price": 132.87,
-      "ret_pct": 0.0051
+      "ret_pct": 0.0064
+    },
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "rating": "强推",
+      "fill_date": "2026-12-16",
+      "fill_price": 87.09,
+      "qty": 100,
+      "shares": 100,
+      "last_price": 87.59,
+      "cost": 8714.09,
+      "value": 8759.0,
+      "pnl": 44.91,
+      "pnl_pct": 0.0052,
+      "stop_price": 84.35,
+      "ret_pct": 0.0052
+    },
+    {
+      "code": "600276",
+      "name": "恒瑞医药",
+      "rating": "强推",
+      "fill_date": "2026-12-17",
+      "fill_price": 47.2,
+      "qty": 200,
+      "shares": 200,
+      "last_price": 45.55,
+      "cost": 9445.09,
+      "value": 9110.0,
+      "pnl": -335.09,
+      "pnl_pct": -0.0355,
+      "stop_price": 43.69,
+      "ret_pct": -0.0355
     },
     {
       "code": "600938",
@@ -531,16 +557,44 @@
       "fill_price": 33.36,
       "qty": 300,
       "shares": 300,
-      "last_price": 29.44,
+      "last_price": 29.79,
       "cost": 10013.1,
-      "value": 8832.0,
-      "pnl": -1181.1,
-      "pnl_pct": -0.118,
+      "value": 8937.0,
+      "pnl": -1076.1,
+      "pnl_pct": -0.1075,
       "stop_price": 26.87,
-      "ret_pct": -0.118
+      "ret_pct": -0.1075
     }
   ],
   "trades": [
+    {
+      "trade_date": "2026-12-17",
+      "code": "600415",
+      "name": "小商品城",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 11.84,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-17",
+      "code": "300308",
+      "name": "中际旭创",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 434.31,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
     {
       "trade_date": "2026-12-16",
       "code": "600066",
@@ -560,8 +614,8 @@
       "code": "300308",
       "name": "中际旭创",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 389.17,
       "fill_date": null,
       "fill_price": null,
@@ -574,13 +628,13 @@
       "code": "600276",
       "name": "恒瑞医药",
       "rating": "强推",
-      "status": "pending",
+      "status": "open",
       "exit_reason": null,
       "entry_target": 47.2,
-      "fill_date": null,
-      "fill_price": null,
-      "qty": 0,
-      "ret_pct": null,
+      "fill_date": "2026-12-17",
+      "fill_price": 47.2,
+      "qty": 200,
+      "ret_pct": -0.0355,
       "hold_days": 0
     },
     {
@@ -588,8 +642,8 @@
       "code": "600690",
       "name": "海尔智家",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 22.38,
       "fill_date": null,
       "fill_price": null,
@@ -622,8 +676,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 87.09,
       "qty": 100,
-      "ret_pct": 0.0141,
-      "hold_days": 0
+      "ret_pct": 0.0052,
+      "hold_days": 1
     },
     {
       "trade_date": "2026-12-14",
@@ -650,8 +704,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 74.94,
       "qty": 100,
-      "ret_pct": 0.0605,
-      "hold_days": 0
+      "ret_pct": 0.1019,
+      "hold_days": 1
     },
     {
       "trade_date": "2026-12-11",
@@ -762,8 +816,8 @@
       "fill_date": "2026-12-09",
       "fill_price": 149.69,
       "qty": 100,
-      "ret_pct": 0.0051,
-      "hold_days": 5
+      "ret_pct": 0.0064,
+      "hold_days": 6
     },
     {
       "trade_date": "2026-12-09",
@@ -874,8 +928,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "ret_pct": 0.0288,
-      "hold_days": 8
+      "ret_pct": 0.0626,
+      "hold_days": 9
     },
     {
       "trade_date": "2026-12-04",
@@ -902,8 +956,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "ret_pct": 0.0218,
-      "hold_days": 8
+      "ret_pct": 0.0232,
+      "hold_days": 9
     },
     {
       "trade_date": "2026-12-04",
@@ -1798,8 +1852,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "ret_pct": -0.118,
-      "hold_days": 31
+      "ret_pct": -0.1075,
+      "hold_days": 32
     },
     {
       "trade_date": "2026-11-02",
@@ -2503,13 +2557,13 @@
     }
   ],
   "stats": {
-    "orders": 140,
-    "filled": 18,
-    "open": 6,
+    "orders": 142,
+    "filled": 19,
+    "open": 7,
     "closed": 12,
-    "pending": 4,
-    "expired": 118,
-    "fill_rate": 0.1286,
+    "pending": 3,
+    "expired": 120,
+    "fill_rate": 0.1338,
     "win_rate": 0.25,
     "verdict": [
       "需修正",
