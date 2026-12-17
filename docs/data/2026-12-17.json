@@ -927,8 +927,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "动物保健Ⅱ",
+      "changePct": 4.59,
+      "mainNetInflowYi": 0.8739,
+      "leader": "生物股份"
+    },
+    {
+      "name": "元件",
+      "changePct": 2.4,
+      "mainNetInflowYi": 25.5279,
+      "leader": "科翔股份"
+    },
+    {
+      "name": "通信设备",
+      "changePct": 1.77,
+      "mainNetInflowYi": 34.4223,
+      "leader": "广和通"
+    },
+    {
+      "name": "消费电子",
+      "changePct": 1.68,
+      "mainNetInflowYi": 12.4068,
+      "leader": "统联精密"
+    },
+    {
+      "name": "贵金属",
+      "changePct": 1.57,
+      "mainNetInflowYi": 2.9695,
+      "leader": "招金黄金"
+    },
+    {
+      "name": "电机Ⅱ",
+      "changePct": 1.47,
+      "mainNetInflowYi": 2.4461,
+      "leader": "鸣志电器"
+    },
+    {
+      "name": "综合Ⅱ",
+      "changePct": 1.37,
+      "mainNetInflowYi": 0.4295,
+      "leader": "东阳光"
+    },
+    {
+      "name": "金属新材料",
+      "changePct": 1.35,
+      "mainNetInflowYi": 0.6951,
+      "leader": "正海磁材"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": 7.1558,
+      "mainNetInflow5dYi": 39.3392,
+      "mainNetInflow10dYi": -21.164
+    },
+    "600415": {
+      "code": "600415",
+      "name": "小商品城",
+      "mainNetInflowYi": -0.1435,
+      "mainNetInflow5dYi": -1.2606,
+      "mainNetInflow10dYi": -1.8325
+    },
+    "000423": {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "mainNetInflowYi": -0.2857,
+      "mainNetInflow5dYi": -0.7764,
+      "mainNetInflow10dYi": -1.5572
+    },
+    "000568": {
+      "code": "000568",
+      "name": "泸州老窖",
+      "mainNetInflowYi": -0.2793,
+      "mainNetInflow5dYi": -0.4894,
+      "mainNetInflow10dYi": -1.8192
+    },
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": 0.6092,
+      "mainNetInflow5dYi": 1.2532,
+      "mainNetInflow10dYi": 3.6708
+    },
+    "600519": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "mainNetInflowYi": -1.6286,
+      "mainNetInflow5dYi": -6.803,
+      "mainNetInflow10dYi": -1.9378
+    },
+    "300124": {
+      "code": "300124",
+      "name": "汇川技术",
+      "mainNetInflowYi": -0.3789,
+      "mainNetInflow5dYi": 4.8964,
+      "mainNetInflow10dYi": 3.1285
+    },
+    "600887": {
+      "code": "600887",
+      "name": "伊利股份",
+      "mainNetInflowYi": -0.3519,
+      "mainNetInflow5dYi": -0.7416,
+      "mainNetInflow10dYi": 4.3592
+    }
+  },
   "paper_holdings": [
     {
       "code": "600276",
