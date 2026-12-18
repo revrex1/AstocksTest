@@ -923,8 +923,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "旅游及景区",
+      "changePct": 2.66,
+      "mainNetInflowYi": 3.6191,
+      "leader": "凯撒旅业"
+    },
+    {
+      "name": "酒店餐饮",
+      "changePct": 1.44,
+      "mainNetInflowYi": 3.8414,
+      "leader": "西安饮食"
+    },
+    {
+      "name": "航运港口",
+      "changePct": 1.41,
+      "mainNetInflowYi": 1.024,
+      "leader": "海峡股份"
+    },
+    {
+      "name": "航空机场",
+      "changePct": 1.17,
+      "mainNetInflowYi": -1.2939,
+      "leader": "春秋航空"
+    },
+    {
+      "name": "饮料乳品",
+      "changePct": 1.12,
+      "mainNetInflowYi": -1.7541,
+      "leader": "一鸣食品"
+    },
+    {
+      "name": "国有大型银行Ⅱ",
+      "changePct": 1.05,
+      "mainNetInflowYi": 0.2687,
+      "leader": "交通银行"
+    },
+    {
+      "name": "化学原料",
+      "changePct": 1.02,
+      "mainNetInflowYi": 0.7612,
+      "leader": "英 力 特"
+    },
+    {
+      "name": "铁路公路",
+      "changePct": 0.99,
+      "mainNetInflowYi": 1.2415,
+      "leader": "三羊马"
+    }
+  ],
+  "fundflow": {
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": 0.0356,
+      "mainNetInflow5dYi": -0.8023,
+      "mainNetInflow10dYi": 0.4831
+    },
+    "600415": {
+      "code": "600415",
+      "name": "小商品城",
+      "mainNetInflowYi": -0.5124,
+      "mainNetInflow5dYi": -1.2667,
+      "mainNetInflow10dYi": -1.8844
+    },
+    "600600": {
+      "code": "600600",
+      "name": "青岛啤酒",
+      "mainNetInflowYi": -0.2521,
+      "mainNetInflow5dYi": -2.1785,
+      "mainNetInflow10dYi": -3.1584
+    },
+    "600938": {
+      "code": "600938",
+      "name": "中国海油",
+      "mainNetInflowYi": 0.134,
+      "mainNetInflow5dYi": -8.9833,
+      "mainNetInflow10dYi": -10.8486
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": -2.2347,
+      "mainNetInflow5dYi": -0.0466,
+      "mainNetInflow10dYi": 2.8362
+    },
+    "000423": {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "mainNetInflowYi": -0.3771,
+      "mainNetInflow5dYi": -0.7702,
+      "mainNetInflow10dYi": -1.8145
+    },
+    "000538": {
+      "code": "000538",
+      "name": "云南白药",
+      "mainNetInflowYi": -0.0634,
+      "mainNetInflow5dYi": -0.3368,
+      "mainNetInflow10dYi": -0.2626
+    },
+    "000792": {
+      "code": "000792",
+      "name": "盐湖股份",
+      "mainNetInflowYi": -0.9618,
+      "mainNetInflow5dYi": 1.1805,
+      "mainNetInflow10dYi": 0.0056
+    }
+  },
   "paper_holdings": [
     {
       "code": "600276",
