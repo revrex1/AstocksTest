@@ -926,8 +926,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "软件开发",
+      "changePct": 6.34,
+      "mainNetInflowYi": 52.2214,
+      "leader": "高伟达"
+    },
+    {
+      "name": "数字媒体",
+      "changePct": 5.42,
+      "mainNetInflowYi": 4.0672,
+      "leader": "值得买"
+    },
+    {
+      "name": "影视院线",
+      "changePct": 4.68,
+      "mainNetInflowYi": 3.9808,
+      "leader": "ST华谊"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "changePct": 4.66,
+      "mainNetInflowYi": 27.945,
+      "leader": "宇信科技"
+    },
+    {
+      "name": "航空装备Ⅱ",
+      "changePct": 4.44,
+      "mainNetInflowYi": 6.9397,
+      "leader": "三角防务"
+    },
+    {
+      "name": "照明设备Ⅱ",
+      "changePct": 4.33,
+      "mainNetInflowYi": 2.0736,
+      "leader": "海洋王"
+    },
+    {
+      "name": "广告营销",
+      "changePct": 4.03,
+      "mainNetInflowYi": 14.969,
+      "leader": "元隆雅图"
+    },
+    {
+      "name": "航天装备Ⅱ",
+      "changePct": 3.85,
+      "mainNetInflowYi": 2.1864,
+      "leader": "电科蓝天"
+    }
+  ],
+  "fundflow": {
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": -4.3413,
+      "mainNetInflow5dYi": -2.2985,
+      "mainNetInflow10dYi": 6.5124
+    },
+    "000333": {
+      "code": "000333",
+      "name": "美的集团",
+      "mainNetInflowYi": -2.2532,
+      "mainNetInflow5dYi": -6.8489,
+      "mainNetInflow10dYi": -8.5459
+    },
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": -0.3686,
+      "mainNetInflow5dYi": 2.1974,
+      "mainNetInflow10dYi": 3.6738
+    },
+    "600415": {
+      "code": "600415",
+      "name": "小商品城",
+      "mainNetInflowYi": -0.1664,
+      "mainNetInflow5dYi": -1.4429,
+      "mainNetInflow10dYi": -2.6237
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": 1.4326,
+      "mainNetInflow5dYi": 0.6681,
+      "mainNetInflow10dYi": 13.7364
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": 3.9745,
+      "mainNetInflow5dYi": -0.2423,
+      "mainNetInflow10dYi": -13.2013
+    },
+    "600938": {
+      "code": "600938",
+      "name": "中国海油",
+      "mainNetInflowYi": -0.3225,
+      "mainNetInflow5dYi": -1.0341,
+      "mainNetInflow10dYi": -8.6098
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": 0.2222,
+      "mainNetInflow5dYi": -1.5652,
+      "mainNetInflow10dYi": -1.243
+    }
+  },
   "paper_holdings": [
     {
       "code": "600276",
