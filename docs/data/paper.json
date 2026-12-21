@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21 09:32:41",
+  "updated_at": "2026-12-21 15:05:29",
   "capital": 100000.0,
-  "equity": 94179.2,
-  "cash": 23365.2,
-  "open_cost": 70351.7,
-  "open_value": 70814.0,
-  "unrealized": 462.3,
-  "realized": -6283.1,
-  "total_return": -0.0582,
-  "exposure": 0.7519,
+  "equity": 93914.3,
+  "cash": 38845.3,
+  "open_cost": 55377.55,
+  "open_value": 55069.0,
+  "unrealized": -308.55,
+  "realized": -5777.15,
+  "total_return": -0.0609,
+  "exposure": 0.5864,
   "max_positions": 8,
   "curve": [
     {
@@ -460,6 +460,16 @@
       "ret": 0.0013,
       "cum": -0.0582,
       "positions": 7
+    },
+    {
+      "date": "2026-12-21",
+      "cash": 38845.3,
+      "value": 55069.0,
+      "equity": 93914.3,
+      "pnl": -264.9,
+      "ret": -0.0028,
+      "cum": -0.0609,
+      "positions": 6
     }
   ],
   "positions": [
@@ -471,13 +481,13 @@
       "fill_price": 74.94,
       "qty": 100,
       "shares": 100,
-      "last_price": 81.65,
+      "last_price": 80.66,
       "cost": 7499.07,
-      "value": 8165.0,
-      "pnl": 665.93,
-      "pnl_pct": 0.0888,
+      "value": 8066.0,
+      "pnl": 566.93,
+      "pnl_pct": 0.0756,
       "stop_price": 72.1,
-      "ret_pct": 0.0888
+      "ret_pct": 0.0756
     },
     {
       "code": "601168",
@@ -487,29 +497,13 @@
       "fill_price": 24.54,
       "qty": 400,
       "shares": 400,
-      "last_price": 25.75,
+      "last_price": 25.87,
       "cost": 9821.1,
-      "value": 10300.0,
-      "pnl": 478.9,
-      "pnl_pct": 0.0488,
+      "value": 10348.0,
+      "pnl": 526.9,
+      "pnl_pct": 0.0536,
       "stop_price": 23.61,
-      "ret_pct": 0.0488
-    },
-    {
-      "code": "603259",
-      "name": "药明康德",
-      "rating": "强推",
-      "fill_date": "2026-12-09",
-      "fill_price": 149.69,
-      "qty": 100,
-      "shares": 100,
-      "last_price": 153.5,
-      "cost": 14974.15,
-      "value": 15350.0,
-      "pnl": 375.85,
-      "pnl_pct": 0.0251,
-      "stop_price": 132.87,
-      "ret_pct": 0.0251
+      "ret_pct": 0.0536
     },
     {
       "code": "601600",
@@ -519,13 +513,13 @@
       "fill_price": 7.6,
       "qty": 1300,
       "shares": 1300,
-      "last_price": 7.84,
+      "last_price": 7.73,
       "cost": 9885.1,
-      "value": 10192.0,
-      "pnl": 306.9,
-      "pnl_pct": 0.031,
+      "value": 10049.0,
+      "pnl": 163.9,
+      "pnl_pct": 0.0166,
       "stop_price": 7.24,
-      "ret_pct": 0.031
+      "ret_pct": 0.0166
     },
     {
       "code": "000568",
@@ -535,13 +529,13 @@
       "fill_price": 87.09,
       "qty": 100,
       "shares": 100,
-      "last_price": 87.5,
+      "last_price": 86.68,
       "cost": 8714.09,
-      "value": 8750.0,
-      "pnl": 35.91,
-      "pnl_pct": 0.0041,
+      "value": 8668.0,
+      "pnl": -46.09,
+      "pnl_pct": -0.0053,
       "stop_price": 84.35,
-      "ret_pct": 0.0041
+      "ret_pct": -0.0053
     },
     {
       "code": "600276",
@@ -551,13 +545,13 @@
       "fill_price": 47.2,
       "qty": 200,
       "shares": 200,
-      "last_price": 45.6,
+      "last_price": 45.17,
       "cost": 9445.09,
-      "value": 9120.0,
-      "pnl": -325.09,
-      "pnl_pct": -0.0344,
+      "value": 9034.0,
+      "pnl": -411.09,
+      "pnl_pct": -0.0435,
       "stop_price": 43.69,
-      "ret_pct": -0.0344
+      "ret_pct": -0.0435
     },
     {
       "code": "600938",
@@ -567,16 +561,72 @@
       "fill_price": 33.36,
       "qty": 300,
       "shares": 300,
-      "last_price": 29.79,
+      "last_price": 29.68,
       "cost": 10013.1,
-      "value": 8937.0,
-      "pnl": -1076.1,
-      "pnl_pct": -0.1075,
+      "value": 8904.0,
+      "pnl": -1109.1,
+      "pnl_pct": -0.1108,
       "stop_price": 26.87,
-      "ret_pct": -0.1075
+      "ret_pct": -0.1108
     }
   ],
   "trades": [
+    {
+      "trade_date": "2026-12-21",
+      "code": "600415",
+      "name": "小商品城",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 11.97,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-21",
+      "code": "600690",
+      "name": "海尔智家",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 22.17,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-21",
+      "code": "000333",
+      "name": "美的集团",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 91.6,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-21",
+      "code": "601899",
+      "name": "紫金矿业",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 24.12,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
     {
       "trade_date": "2026-12-18",
       "code": "000423",
@@ -610,8 +660,8 @@
       "code": "601899",
       "name": "紫金矿业",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 23.95,
       "fill_date": null,
       "fill_price": null,
@@ -624,8 +674,8 @@
       "code": "600415",
       "name": "小商品城",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 11.84,
       "fill_date": null,
       "fill_price": null,
@@ -638,8 +688,8 @@
       "code": "300308",
       "name": "中际旭创",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 434.31,
       "fill_date": null,
       "fill_price": null,
@@ -686,8 +736,8 @@
       "fill_date": "2026-12-17",
       "fill_price": 47.2,
       "qty": 200,
-      "ret_pct": -0.0344,
-      "hold_days": 1
+      "ret_pct": -0.0435,
+      "hold_days": 2
     },
     {
       "trade_date": "2026-12-15",
@@ -728,8 +778,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 87.09,
       "qty": 100,
-      "ret_pct": 0.0041,
-      "hold_days": 2
+      "ret_pct": -0.0053,
+      "hold_days": 3
     },
     {
       "trade_date": "2026-12-14",
@@ -756,8 +806,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 74.94,
       "qty": 100,
-      "ret_pct": 0.0888,
-      "hold_days": 2
+      "ret_pct": 0.0756,
+      "hold_days": 3
     },
     {
       "trade_date": "2026-12-11",
@@ -862,14 +912,14 @@
       "code": "603259",
       "name": "药明康德",
       "rating": "强推",
-      "status": "open",
-      "exit_reason": null,
+      "status": "closed",
+      "exit_reason": "tp1",
       "entry_target": 149.69,
       "fill_date": "2026-12-09",
       "fill_price": 149.69,
       "qty": 100,
-      "ret_pct": 0.0251,
-      "hold_days": 7
+      "ret_pct": 0.0338,
+      "hold_days": 8
     },
     {
       "trade_date": "2026-12-09",
@@ -980,8 +1030,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "ret_pct": 0.0488,
-      "hold_days": 10
+      "ret_pct": 0.0536,
+      "hold_days": 11
     },
     {
       "trade_date": "2026-12-04",
@@ -1008,8 +1058,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "ret_pct": 0.031,
-      "hold_days": 10
+      "ret_pct": 0.0166,
+      "hold_days": 11
     },
     {
       "trade_date": "2026-12-04",
@@ -1904,8 +1954,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "ret_pct": -0.1075,
-      "hold_days": 33
+      "ret_pct": -0.1108,
+      "hold_days": 34
     },
     {
       "trade_date": "2026-11-02",
@@ -2609,17 +2659,17 @@
     }
   ],
   "stats": {
-    "orders": 145,
+    "orders": 149,
     "filled": 19,
-    "open": 7,
-    "closed": 12,
-    "pending": 5,
-    "expired": 121,
-    "fill_rate": 0.131,
-    "win_rate": 0.25,
+    "open": 6,
+    "closed": 13,
+    "pending": 6,
+    "expired": 124,
+    "fill_rate": 0.1275,
+    "win_rate": 0.3077,
     "verdict": [
       "需修正",
-      "12 笔平仓胜率 25%、期望 -4.12%/笔，买卖点需重设"
+      "13 笔平仓胜率 31%、期望 -3.55%/笔，买卖点需重设"
     ]
   }
 }
