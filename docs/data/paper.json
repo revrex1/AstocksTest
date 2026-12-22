@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22 09:32:48",
+  "updated_at": "2026-12-22 15:05:29",
   "capital": 100000.0,
-  "equity": 93914.3,
+  "equity": 93563.3,
   "cash": 38845.3,
   "open_cost": 55377.55,
-  "open_value": 55069.0,
-  "unrealized": -308.55,
+  "open_value": 54718.0,
+  "unrealized": -659.55,
   "realized": -5777.15,
-  "total_return": -0.0609,
-  "exposure": 0.5864,
+  "total_return": -0.0644,
+  "exposure": 0.5848,
   "max_positions": 8,
   "curve": [
     {
@@ -470,25 +470,19 @@
       "ret": -0.0028,
       "cum": -0.0609,
       "positions": 6
+    },
+    {
+      "date": "2026-12-22",
+      "cash": 38845.3,
+      "value": 54718.0,
+      "equity": 93563.3,
+      "pnl": -351.0,
+      "ret": -0.0037,
+      "cum": -0.0644,
+      "positions": 6
     }
   ],
   "positions": [
-    {
-      "code": "002463",
-      "name": "沪电股份",
-      "rating": "强推",
-      "fill_date": "2026-12-16",
-      "fill_price": 74.94,
-      "qty": 100,
-      "shares": 100,
-      "last_price": 80.66,
-      "cost": 7499.07,
-      "value": 8066.0,
-      "pnl": 566.93,
-      "pnl_pct": 0.0756,
-      "stop_price": 72.1,
-      "ret_pct": 0.0756
-    },
     {
       "code": "601168",
       "name": "西部矿业",
@@ -497,29 +491,13 @@
       "fill_price": 24.54,
       "qty": 400,
       "shares": 400,
-      "last_price": 25.87,
+      "last_price": 25.68,
       "cost": 9821.1,
-      "value": 10348.0,
-      "pnl": 526.9,
-      "pnl_pct": 0.0536,
+      "value": 10272.0,
+      "pnl": 450.9,
+      "pnl_pct": 0.0459,
       "stop_price": 23.61,
-      "ret_pct": 0.0536
-    },
-    {
-      "code": "601600",
-      "name": "中国铝业",
-      "rating": "强推",
-      "fill_date": "2026-12-04",
-      "fill_price": 7.6,
-      "qty": 1300,
-      "shares": 1300,
-      "last_price": 7.73,
-      "cost": 9885.1,
-      "value": 10049.0,
-      "pnl": 163.9,
-      "pnl_pct": 0.0166,
-      "stop_price": 7.24,
-      "ret_pct": 0.0166
+      "ret_pct": 0.0459
     },
     {
       "code": "000568",
@@ -529,13 +507,45 @@
       "fill_price": 87.09,
       "qty": 100,
       "shares": 100,
-      "last_price": 86.68,
+      "last_price": 90.5,
       "cost": 8714.09,
-      "value": 8668.0,
-      "pnl": -46.09,
-      "pnl_pct": -0.0053,
+      "value": 9050.0,
+      "pnl": 335.91,
+      "pnl_pct": 0.0385,
       "stop_price": 84.35,
-      "ret_pct": -0.0053
+      "ret_pct": 0.0385
+    },
+    {
+      "code": "601600",
+      "name": "中国铝业",
+      "rating": "强推",
+      "fill_date": "2026-12-04",
+      "fill_price": 7.6,
+      "qty": 1300,
+      "shares": 1300,
+      "last_price": 7.74,
+      "cost": 9885.1,
+      "value": 10062.0,
+      "pnl": 176.9,
+      "pnl_pct": 0.0179,
+      "stop_price": 7.24,
+      "ret_pct": 0.0179
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "rating": "强推",
+      "fill_date": "2026-12-16",
+      "fill_price": 74.94,
+      "qty": 100,
+      "shares": 100,
+      "last_price": 73.0,
+      "cost": 7499.07,
+      "value": 7300.0,
+      "pnl": -199.07,
+      "pnl_pct": -0.0265,
+      "stop_price": 72.22,
+      "ret_pct": -0.0265
     },
     {
       "code": "600276",
@@ -545,13 +555,13 @@
       "fill_price": 47.2,
       "qty": 200,
       "shares": 200,
-      "last_price": 45.17,
+      "last_price": 44.9,
       "cost": 9445.09,
-      "value": 9034.0,
-      "pnl": -411.09,
-      "pnl_pct": -0.0435,
+      "value": 8980.0,
+      "pnl": -465.09,
+      "pnl_pct": -0.0492,
       "stop_price": 43.69,
-      "ret_pct": -0.0435
+      "ret_pct": -0.0492
     },
     {
       "code": "600938",
@@ -561,16 +571,58 @@
       "fill_price": 33.36,
       "qty": 300,
       "shares": 300,
-      "last_price": 29.68,
+      "last_price": 30.18,
       "cost": 10013.1,
-      "value": 8904.0,
-      "pnl": -1109.1,
-      "pnl_pct": -0.1108,
+      "value": 9054.0,
+      "pnl": -959.1,
+      "pnl_pct": -0.0958,
       "stop_price": 26.87,
-      "ret_pct": -0.1108
+      "ret_pct": -0.0958
     }
   ],
   "trades": [
+    {
+      "trade_date": "2026-12-22",
+      "code": "603799",
+      "name": "华友钴业",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 32.43,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-22",
+      "code": "601899",
+      "name": "紫金矿业",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 24.05,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-22",
+      "code": "300308",
+      "name": "中际旭创",
+      "rating": "强推",
+      "status": "expired",
+      "exit_reason": "cash_short",
+      "entry_target": 425.89,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
     {
       "trade_date": "2026-12-21",
       "code": "600415",
@@ -618,8 +670,8 @@
       "code": "601899",
       "name": "紫金矿业",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 24.12,
       "fill_date": null,
       "fill_price": null,
@@ -632,8 +684,8 @@
       "code": "000423",
       "name": "东阿阿胶",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 50.05,
       "fill_date": null,
       "fill_price": null,
@@ -646,8 +698,8 @@
       "code": "000538",
       "name": "云南白药",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 54.27,
       "fill_date": null,
       "fill_price": null,
@@ -736,8 +788,8 @@
       "fill_date": "2026-12-17",
       "fill_price": 47.2,
       "qty": 200,
-      "ret_pct": -0.0435,
-      "hold_days": 2
+      "ret_pct": -0.0492,
+      "hold_days": 3
     },
     {
       "trade_date": "2026-12-15",
@@ -778,8 +830,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 87.09,
       "qty": 100,
-      "ret_pct": -0.0053,
-      "hold_days": 3
+      "ret_pct": 0.0385,
+      "hold_days": 4
     },
     {
       "trade_date": "2026-12-14",
@@ -806,8 +858,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 74.94,
       "qty": 100,
-      "ret_pct": 0.0756,
-      "hold_days": 3
+      "ret_pct": -0.0265,
+      "hold_days": 4
     },
     {
       "trade_date": "2026-12-11",
@@ -1030,8 +1082,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "ret_pct": 0.0536,
-      "hold_days": 11
+      "ret_pct": 0.0459,
+      "hold_days": 12
     },
     {
       "trade_date": "2026-12-04",
@@ -1058,8 +1110,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "ret_pct": 0.0166,
-      "hold_days": 11
+      "ret_pct": 0.0179,
+      "hold_days": 12
     },
     {
       "trade_date": "2026-12-04",
@@ -1954,8 +2006,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "ret_pct": -0.1108,
-      "hold_days": 34
+      "ret_pct": -0.0958,
+      "hold_days": 35
     },
     {
       "trade_date": "2026-11-02",
@@ -2659,13 +2711,13 @@
     }
   ],
   "stats": {
-    "orders": 149,
+    "orders": 152,
     "filled": 19,
     "open": 6,
     "closed": 13,
-    "pending": 6,
-    "expired": 124,
-    "fill_rate": 0.1275,
+    "pending": 5,
+    "expired": 128,
+    "fill_rate": 0.125,
     "win_rate": 0.3077,
     "verdict": [
       "需修正",
