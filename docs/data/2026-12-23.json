@@ -953,8 +953,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "渔业",
+      "changePct": 2.23,
+      "mainNetInflowYi": 2.7725,
+      "leader": "好当家"
+    },
+    {
+      "name": "股份制银行Ⅱ",
+      "changePct": 1.6,
+      "mainNetInflowYi": -2.5003,
+      "leader": "招商银行"
+    },
+    {
+      "name": "城商行Ⅱ",
+      "changePct": 1.32,
+      "mainNetInflowYi": -1.6209,
+      "leader": "长沙银行"
+    },
+    {
+      "name": "国有大型银行Ⅱ",
+      "changePct": 1.13,
+      "mainNetInflowYi": -2.4069,
+      "leader": "邮储银行"
+    },
+    {
+      "name": "保险Ⅱ",
+      "changePct": 1.08,
+      "mainNetInflowYi": 2.1158,
+      "leader": "中国人保"
+    },
+    {
+      "name": "航运港口",
+      "changePct": 0.9,
+      "mainNetInflowYi": 0.6088,
+      "leader": "宁波港"
+    },
+    {
+      "name": "炼化及贸易",
+      "changePct": 0.87,
+      "mainNetInflowYi": 1.1279,
+      "leader": "广汇能源"
+    },
+    {
+      "name": "煤炭开采",
+      "changePct": 0.85,
+      "mainNetInflowYi": -6.4104,
+      "leader": "电投能源"
+    }
+  ],
+  "fundflow": {
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": -0.1337,
+      "mainNetInflow5dYi": 0.0808,
+      "mainNetInflow10dYi": 0.2285
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": 3.3574,
+      "mainNetInflow5dYi": -3.9113,
+      "mainNetInflow10dYi": -6.4492
+    },
+    "000333": {
+      "code": "000333",
+      "name": "美的集团",
+      "mainNetInflowYi": 2.055,
+      "mainNetInflow5dYi": -6.239,
+      "mainNetInflow10dYi": -10.7354
+    },
+    "688008": {
+      "code": "688008",
+      "name": "澜起科技",
+      "mainNetInflowYi": -1.8313,
+      "mainNetInflow5dYi": 3.0311,
+      "mainNetInflow10dYi": 4.9176
+    },
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -26.0617,
+      "mainNetInflow5dYi": -17.037,
+      "mainNetInflow10dYi": -4.2039
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": 5.3664,
+      "mainNetInflow5dYi": 5.5401,
+      "mainNetInflow10dYi": 19.7304
+    },
+    "000792": {
+      "code": "000792",
+      "name": "盐湖股份",
+      "mainNetInflowYi": 0.5166,
+      "mainNetInflow5dYi": -1.7787,
+      "mainNetInflow10dYi": -2.1065
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": -0.9122,
+      "mainNetInflow5dYi": -1.8925,
+      "mainNetInflow10dYi": -0.347
+    }
+  },
   "paper_holdings": [
     {
       "code": "688008",
