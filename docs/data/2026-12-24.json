@@ -950,8 +950,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "自动化设备",
+      "changePct": 4.04,
+      "mainNetInflowYi": 15.9376,
+      "leader": "绿的谐波"
+    },
+    {
+      "name": "家电零部件Ⅱ",
+      "changePct": 3.42,
+      "mainNetInflowYi": 4.3859,
+      "leader": "同星科技"
+    },
+    {
+      "name": "汽车零部件",
+      "changePct": 3.39,
+      "mainNetInflowYi": 30.672,
+      "leader": "斯菱智驱"
+    },
+    {
+      "name": "电机Ⅱ",
+      "changePct": 2.97,
+      "mainNetInflowYi": 2.9559,
+      "leader": "三瑞智能"
+    },
+    {
+      "name": "影视院线",
+      "changePct": 2.73,
+      "mainNetInflowYi": 4.2941,
+      "leader": "奥飞娱乐"
+    },
+    {
+      "name": "通用设备",
+      "changePct": 2.67,
+      "mainNetInflowYi": 19.8966,
+      "leader": "翔楼新材"
+    },
+    {
+      "name": "汽车服务",
+      "changePct": 2.22,
+      "mainNetInflowYi": -0.9787,
+      "leader": "阿尔特"
+    },
+    {
+      "name": "软件开发",
+      "changePct": 2.12,
+      "mainNetInflowYi": 15.6049,
+      "leader": "思特奇"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": 4.985,
+      "mainNetInflow5dYi": -62.8883,
+      "mainNetInflow10dYi": -23.5491
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": 1.9425,
+      "mainNetInflow5dYi": 0.8512,
+      "mainNetInflow10dYi": -3.4937
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": -7.5775,
+      "mainNetInflow5dYi": 8.6673,
+      "mainNetInflow10dYi": 24.8138
+    },
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": -0.1695,
+      "mainNetInflow5dYi": -0.0691,
+      "mainNetInflow10dYi": -0.3183
+    },
+    "000651": {
+      "code": "000651",
+      "name": "格力电器",
+      "mainNetInflowYi": -1.9327,
+      "mainNetInflow5dYi": -0.3489,
+      "mainNetInflow10dYi": -6.4147
+    },
+    "688008": {
+      "code": "688008",
+      "name": "澜起科技",
+      "mainNetInflowYi": 2.0523,
+      "mainNetInflow5dYi": -0.3574,
+      "mainNetInflow10dYi": 2.4523
+    },
+    "002475": {
+      "code": "002475",
+      "name": "立讯精密",
+      "mainNetInflowYi": 3.6656,
+      "mainNetInflow5dYi": -6.8507,
+      "mainNetInflow10dYi": -3.695
+    },
+    "600519": {
+      "code": "600519",
+      "name": "贵州茅台",
+      "mainNetInflowYi": -1.3585,
+      "mainNetInflow5dYi": -2.117,
+      "mainNetInflow10dYi": -8.92
+    }
+  },
   "paper_holdings": [
     {
       "code": "300308",
