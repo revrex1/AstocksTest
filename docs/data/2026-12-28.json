@@ -1,0 +1,1045 @@
+{
+  "date": "2026-12-28",
+  "source": "live",
+  "bench_name": "沪深300",
+  "bench_pct": -0.0011,
+  "stats": null,
+  "picks": [
+    {
+      "rank": 1,
+      "code": "601899",
+      "name": "紫金矿业",
+      "rating": "强推",
+      "total_score": 72.7,
+      "investability": 85.33,
+      "ref_price": 24.87,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 22.38,
+      "primary_entry": 24.48,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "强推",
+        "rating_reason": "贵金属龙头估值低位，业绩确定性强，契合避险资产主线",
+        "total_weight": 90,
+        "entry": {
+          "primary": 24.48,
+          "secondary": 24.18
+        },
+        "stop_loss": 22.38,
+        "resistance": 33.56,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 5,
+            "price": 26.1,
+            "reason": "上方首阻力 24.96，本轮按 +5% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 11.3,
+            "price": 27.67,
+            "reason": "上方次阻力 25.10，本轮按 +11.3% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 35,
+            "price": 33.56,
+            "reason": "52 周高位 44.94 距现价过远，本轮按 +35% 设定"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 22.38 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 33.56 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "归母净利润同比 62% 显著爆发",
+          "ROE 33.04% 资本回报优秀",
+          "资产负债率 50% 财务稳健",
+          "PEG 0.15 极低估",
+          "股息率 1.69% 稳定派息"
+        ],
+        "risks": [],
+        "tags": [
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "PEG低估",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 24.18,
+        "valid_days": 3,
+        "stop_price": 22.38,
+        "tp_prices": [
+          26.1,
+          27.67,
+          33.56
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    },
+    {
+      "rank": 2,
+      "code": "002916",
+      "name": "深南电路",
+      "rating": "强推",
+      "total_score": 67.1,
+      "investability": 89.11,
+      "ref_price": 171.74,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 158.7,
+      "primary_entry": 171.2,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "强推",
+        "rating_reason": "元件龙头估值处历史低位，业绩高增，契合科技自主主线",
+        "total_weight": 70,
+        "entry": {
+          "primary": 171.2,
+          "secondary": 169.05
+        },
+        "stop_loss": 158.7,
+        "resistance": 237.71,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 12,
+            "price": 193.2,
+            "reason": "上方首阻力 223.98，本轮按 +12% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 30,
+            "price": 224.25,
+            "reason": "上方次阻力 225.70，本轮按 +30% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 37.8,
+            "price": 237.71,
+            "reason": "52 周高位 484.57 距现价过远，本轮按 +37.8% 设定"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 158.70 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 237.71 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "营收同比 32.1% 高增长",
+          "归母净利润同比 74% 显著爆发",
+          "ROE 20.79% 资本回报优秀",
+          "PEG 0.31 极低估"
+        ],
+        "risks": [],
+        "tags": [
+          {
+            "text": "高增长",
+            "positive": true
+          },
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "PEG低估",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 169.05,
+        "valid_days": 3,
+        "stop_price": 158.7,
+        "tp_prices": [
+          193.2,
+          224.25,
+          237.71
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    },
+    {
+      "rank": 3,
+      "code": "002463",
+      "name": "沪电股份",
+      "rating": "强推",
+      "total_score": 65.0,
+      "investability": 90.42,
+      "ref_price": 66.0,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 59.88,
+      "primary_entry": 64.98,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "强推",
+        "rating_reason": "元件细分龙头估值低位，业绩高增，盈利质量持续向好",
+        "total_weight": 70,
+        "entry": {
+          "primary": 64.98,
+          "secondary": 64.2
+        },
+        "stop_loss": 59.88,
+        "resistance": 91.68,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 12,
+            "price": 74.51,
+            "reason": "上方首阻力 85.28，本轮按 +12% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 30,
+            "price": 86.49,
+            "reason": "上方次阻力 90.70，本轮按 +30% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 37.8,
+            "price": 91.68,
+            "reason": "52 周高位 158.20 距现价过远，本轮按 +37.8% 设定"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 59.88 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 91.68 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "营收同比 42.0% 高增长",
+          "归母净利润同比 48% 显著爆发",
+          "ROE 28.57% 资本回报优秀",
+          "PEG 0.40 极低估"
+        ],
+        "risks": [],
+        "tags": [
+          {
+            "text": "高增长",
+            "positive": true
+          },
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "PEG低估",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 64.2,
+        "valid_days": 3,
+        "stop_price": 59.88,
+        "tp_prices": [
+          74.51,
+          86.49,
+          91.68
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    },
+    {
+      "rank": 4,
+      "code": "300308",
+      "name": "中际旭创",
+      "rating": "强推",
+      "total_score": 74.0,
+      "investability": 87.33,
+      "ref_price": 360.0,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 333.21,
+      "primary_entry": 361.74,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "强推",
+        "rating_reason": "光模块龙头估值处历史低位，业绩高增，契合高端制造主线",
+        "total_weight": 90,
+        "entry": {
+          "primary": 361.74,
+          "secondary": 354.94
+        },
+        "stop_loss": 333.21,
+        "resistance": 497.14,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 12,
+            "price": 405.65,
+            "reason": "上方首阻力 428.08，本轮按 +12% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 29.49,
+            "price": 469.0,
+            "reason": "上方次阻力 469.00，本轮按 +29.49% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 37.26,
+            "price": 497.14,
+            "reason": "52 周高位 1416.88 距现价过远，本轮按 +37.26% 设定"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 333.21 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 497.14 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "营收同比 60.3% 高增长",
+          "归母净利润同比 109% 显著爆发",
+          "ROE 43.84% 资本回报优秀",
+          "资产负债率 23% 财务稳健",
+          "扣非同比 +29.6% 业绩含金量高",
+          "PEG 0.16 极低估"
+        ],
+        "risks": [],
+        "tags": [
+          {
+            "text": "高增长",
+            "positive": true
+          },
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "PEG低估",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 354.94,
+        "valid_days": 3,
+        "stop_price": 333.21,
+        "tp_prices": [
+          405.65,
+          469.0,
+          497.14
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    },
+    {
+      "rank": 5,
+      "code": "300274",
+      "name": "阳光电源",
+      "rating": "可关注",
+      "total_score": 62.8,
+      "investability": 86.62,
+      "ref_price": 64.22,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 60.76,
+      "primary_entry": 64.92,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "可关注",
+        "rating_reason": "光伏逆变器龙头估值低位，业绩成色优，静待行业景气催化",
+        "total_weight": 70,
+        "entry": {
+          "primary": 64.92,
+          "secondary": 63.69
+        },
+        "stop_loss": 60.76,
+        "resistance": 87.74,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 6.48,
+            "price": 69.2,
+            "reason": "上方首阻力 69.20，本轮按 +6.48% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 22.93,
+            "price": 79.89,
+            "reason": "上方次阻力 79.89，本轮按 +22.93% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 35,
+            "price": 87.74,
+            "reason": "52 周高位 191.71 距现价过远，本轮按 +35% 设定"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 60.76 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 87.74 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "归母净利润同比 22% 稳健增长",
+          "ROE 31.26% 资本回报优秀",
+          "PEG 0.74 低估"
+        ],
+        "risks": [
+          "负债率 62% 偏高"
+        ],
+        "tags": [
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 63.69,
+        "valid_days": 3,
+        "stop_price": 60.76,
+        "tp_prices": [
+          69.2,
+          79.89,
+          87.74
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    },
+    {
+      "rank": 6,
+      "code": "603799",
+      "name": "华友钴业",
+      "rating": "可关注",
+      "total_score": 61.0,
+      "investability": 87.58,
+      "ref_price": 32.5,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 29.61,
+      "primary_entry": 31.95,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "可关注",
+        "rating_reason": "能源金属龙头估值极低，业绩增速快，盈利动能待观察",
+        "total_weight": 70,
+        "entry": {
+          "primary": 31.95,
+          "secondary": 31.56
+        },
+        "stop_loss": 29.61,
+        "resistance": 44.42,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 5,
+            "price": 34.55,
+            "reason": "上方首阻力 34.26，本轮按 +5% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 11.3,
+            "price": 36.62,
+            "reason": "上方次阻力 34.58，本轮按 +11.3% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 35,
+            "price": 44.42,
+            "reason": "52 周高位 82.17 距现价过远，本轮按 +35% 设定"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 29.61 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 44.42 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "营收同比 32.9% 高增长",
+          "归母净利润同比 47% 显著爆发",
+          "ROE 13.70% 资本回报优秀",
+          "PEG 0.21 极低估",
+          "股息率 1.53% 稳定派息"
+        ],
+        "risks": [
+          "负债率 66% 偏高"
+        ],
+        "tags": [
+          {
+            "text": "高增长",
+            "positive": true
+          },
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "PEG低估",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 31.56,
+        "valid_days": 3,
+        "stop_price": 29.61,
+        "tp_prices": [
+          34.55,
+          36.62,
+          44.42
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    },
+    {
+      "rank": 7,
+      "code": "600867",
+      "name": "通化东宝",
+      "rating": "可关注",
+      "total_score": 57.3,
+      "investability": 84.26,
+      "ref_price": 7.42,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 6.99,
+      "primary_entry": 7.46,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "可关注",
+        "rating_reason": "生物制品标的估值处历史低位，业绩高增，股息率具备吸引力",
+        "total_weight": 50,
+        "entry": {
+          "primary": 7.46,
+          "secondary": 7.31
+        },
+        "stop_loss": 6.99,
+        "resistance": 10.67,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 5,
+            "price": 7.83,
+            "reason": "上方首阻力 7.58，本轮按 +5% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 11.3,
+            "price": 8.3,
+            "reason": "上方次阻力 7.59，本轮按 +11.3% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 43.03,
+            "price": 10.67,
+            "reason": "52 周高位 (10.67)"
+          }
+        ],
+        "holding_days": 10,
+        "holding_tag": "短线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "均线多头排列确立",
+            "condition": "MA5>MA10>MA20>MA60 全部满足时加仓 2 档"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 6.99 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 10.67 区域减仓 1/2"
+          },
+          {
+            "type": "sell",
+            "title": "扣非净利润为负（业绩注水风险）",
+            "condition": "扣非同比为负但归母高增长，警惕非经常性损益撑业绩"
+          }
+        ],
+        "reasons": [
+          "营收同比 46.7% 高增长",
+          "归母净利润同比 3006% 显著爆发",
+          "ROE 18.36% 资本回报优秀",
+          "资产负债率 13% 财务稳健",
+          "PEG 0.27 极低估",
+          "股息率 4.04% 高分红"
+        ],
+        "risks": [
+          "归母高增但扣非为负，存在一次性收益嫌疑"
+        ],
+        "tags": [
+          {
+            "text": "高增长",
+            "positive": true
+          },
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "PEG低估",
+            "positive": true
+          },
+          {
+            "text": "高分红",
+            "positive": true
+          },
+          {
+            "text": "底部区间",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 7.31,
+        "valid_days": 3,
+        "stop_price": 6.99,
+        "tp_prices": [
+          7.83,
+          8.3,
+          10.67
+        ],
+        "holding_days": 10,
+        "notes": []
+      }
+    },
+    {
+      "rank": 8,
+      "code": "000568",
+      "name": "泸州老窖",
+      "rating": "可关注",
+      "total_score": 70.5,
+      "investability": 76.61,
+      "ref_price": 92.74,
+      "open": null,
+      "high": null,
+      "low": null,
+      "close": null,
+      "ret_d0": null,
+      "excess_d0": null,
+      "mfe_d0": null,
+      "mae_d0": null,
+      "ret_t1": null,
+      "ret_t3": null,
+      "ret_t5": null,
+      "hit_tp1": null,
+      "hit_stop": null,
+      "stop_loss": 82.55,
+      "primary_entry": 91.72,
+      "strategy": {
+        "source": "snapshot",
+        "captured_at": "2026-12-28 09:33:13",
+        "snapshot_version": 1,
+        "rating": "可关注",
+        "rating_reason": "白酒龙头估值合理，股息率高，契合内需消费提振方向",
+        "total_weight": 90,
+        "entry": {
+          "primary": 91.72,
+          "secondary": 87.13
+        },
+        "stop_loss": 82.55,
+        "resistance": 123.49,
+        "take_profits": [
+          {
+            "level": 1,
+            "pct": 5,
+            "price": 96.31,
+            "reason": "上方首阻力 93.39，本轮按 +5% 分批减仓"
+          },
+          {
+            "level": 2,
+            "pct": 20,
+            "price": 110.06,
+            "reason": "默认 +20% 分批减仓"
+          },
+          {
+            "level": 3,
+            "pct": 34.64,
+            "price": 123.49,
+            "reason": "52 周高位 (123.49)"
+          }
+        ],
+        "holding_days": 45,
+        "holding_tag": "中线",
+        "signals": [
+          {
+            "type": "add",
+            "title": "MACD 金叉",
+            "condition": "DIF 上穿 DEA 即触发首档建仓"
+          },
+          {
+            "type": "sell",
+            "title": "跌破止损位",
+            "condition": "收盘价 < 82.55 立即清仓"
+          },
+          {
+            "type": "reduce",
+            "title": "到达末档止盈目标",
+            "condition": "价格触及 123.49 区域减仓 1/2"
+          }
+        ],
+        "reasons": [
+          "ROE 22.66% 资本回报优秀",
+          "资产负债率 20% 财务稳健",
+          "股息率 4.83% 高分红"
+        ],
+        "risks": [],
+        "tags": [
+          {
+            "text": "高ROE",
+            "positive": true
+          },
+          {
+            "text": "高分红",
+            "positive": true
+          },
+          {
+            "text": "均线多头",
+            "positive": true
+          }
+        ]
+      },
+      "execution": {
+        "entry_mode": "limit",
+        "entry_target": 87.13,
+        "valid_days": 3,
+        "stop_price": 82.55,
+        "tp_prices": [
+          96.31,
+          110.06,
+          123.49
+        ],
+        "holding_days": 45,
+        "notes": []
+      }
+    }
+  ],
+  "sectors": null,
+  "fundflow": null,
+  "paper_holdings": [
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "rating": "强推",
+      "fill_date": "2026-12-24",
+      "fill_price": 373.42,
+      "qty": 100,
+      "last_price": 361.74,
+      "ret_pct": -0.0315,
+      "stop_price": 342.62,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
+      "code": "688008",
+      "name": "澜起科技",
+      "rating": "强推",
+      "fill_date": "2026-12-23",
+      "fill_price": 135.34,
+      "qty": 100,
+      "last_price": 135.66,
+      "ret_pct": 0.002,
+      "stop_price": 129.66,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
+      "code": "000568",
+      "name": "泸州老窖",
+      "rating": "强推",
+      "fill_date": "2026-12-16",
+      "fill_price": 87.09,
+      "qty": 100,
+      "last_price": 93.15,
+      "ret_pct": 0.069,
+      "stop_price": 84.35,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
+      "code": "601168",
+      "name": "西部矿业",
+      "rating": "强推",
+      "fill_date": "2026-12-04",
+      "fill_price": 24.54,
+      "qty": 400,
+      "last_price": 25.91,
+      "ret_pct": 0.0553,
+      "stop_price": 23.61,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
+      "code": "601600",
+      "name": "中国铝业",
+      "rating": "强推",
+      "fill_date": "2026-12-04",
+      "fill_price": 7.6,
+      "qty": 1300,
+      "last_price": 7.5,
+      "ret_pct": -0.0137,
+      "stop_price": 7.24,
+      "exit_date": null,
+      "exit_reason": null
+    },
+    {
+      "code": "600938",
+      "name": "中国海油",
+      "rating": "强推",
+      "fill_date": "2026-11-03",
+      "fill_price": 33.36,
+      "qty": 300,
+      "last_price": 30.83,
+      "ret_pct": -0.0788,
+      "stop_price": 26.87,
+      "exit_date": "2026-12-23",
+      "exit_reason": null
+    }
+  ],
+  "provisional": true
+}
