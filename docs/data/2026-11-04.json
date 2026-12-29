@@ -1054,8 +1054,8 @@
       "fill_date": "2026-12-28",
       "fill_price": 24.18,
       "qty": 200,
-      "last_price": 24.58,
-      "ret_pct": 0.0155,
+      "last_price": 24.5,
+      "ret_pct": 0.0122,
       "stop_price": 22.38,
       "exit_date": null,
       "exit_reason": null
@@ -1067,8 +1067,8 @@
       "fill_date": "2026-12-24",
       "fill_price": 373.42,
       "qty": 100,
-      "last_price": 369.02,
-      "ret_pct": -0.012,
+      "last_price": 382.32,
+      "ret_pct": 0.0236,
       "stop_price": 333.21,
       "exit_date": null,
       "exit_reason": null
@@ -1080,8 +1080,8 @@
       "fill_date": "2026-12-23",
       "fill_price": 135.34,
       "qty": 100,
-      "last_price": 133.2,
-      "ret_pct": -0.0162,
+      "last_price": 136.1,
+      "ret_pct": 0.0052,
       "stop_price": 129.66,
       "exit_date": null,
       "exit_reason": null
@@ -1093,8 +1093,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 87.09,
       "qty": 100,
-      "last_price": 90.84,
-      "ret_pct": 0.0424,
+      "last_price": 91.23,
+      "ret_pct": 0.0469,
       "stop_price": 84.35,
       "exit_date": null,
       "exit_reason": null
@@ -1106,8 +1106,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "last_price": 25.73,
-      "ret_pct": 0.0479,
+      "last_price": 25.4,
+      "ret_pct": 0.0345,
       "stop_price": 23.61,
       "exit_date": null,
       "exit_reason": null
@@ -1119,8 +1119,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "last_price": 7.49,
-      "ret_pct": -0.015,
+      "last_price": 7.42,
+      "ret_pct": -0.0242,
       "stop_price": 7.24,
       "exit_date": null,
       "exit_reason": null
@@ -1132,9 +1132,9 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "last_price": 31.14,
-      "ret_pct": -0.0726,
-      "stop_price": 26.87,
+      "last_price": 31.09,
+      "ret_pct": -0.0736,
+      "stop_price": 28.04,
       "exit_date": "2026-12-23",
       "exit_reason": null
     }
