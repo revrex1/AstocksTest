@@ -948,8 +948,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "旅游及景区",
+      "changePct": 3.23,
+      "mainNetInflowYi": 1.76,
+      "leader": "曲江文旅"
+    },
+    {
+      "name": "计算机设备",
+      "changePct": 2.51,
+      "mainNetInflowYi": 26.18,
+      "leader": "云涌科技"
+    },
+    {
+      "name": "贵金属",
+      "changePct": 2.48,
+      "mainNetInflowYi": 0.82,
+      "leader": "赤峰黄金"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "changePct": 2.47,
+      "mainNetInflowYi": 4.43,
+      "leader": "*ST航图"
+    },
+    {
+      "name": "软件开发",
+      "changePct": 2.39,
+      "mainNetInflowYi": 17.97,
+      "leader": "永信至诚"
+    },
+    {
+      "name": "通信设备",
+      "changePct": 2.39,
+      "mainNetInflowYi": 47.82,
+      "leader": "菲菱科思"
+    },
+    {
+      "name": "酒店餐饮",
+      "changePct": 2.22,
+      "mainNetInflowYi": 3.42,
+      "leader": "西安饮食"
+    },
+    {
+      "name": "军工电子Ⅱ",
+      "changePct": 1.93,
+      "mainNetInflowYi": 3.8,
+      "leader": "邦彦技术"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": 16.17,
+      "mainNetInflow5dYi": -52.17,
+      "mainNetInflow10dYi": -34.48
+    },
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": 2.19,
+      "mainNetInflow5dYi": -18.65,
+      "mainNetInflow10dYi": -15.88
+    },
+    "600938": {
+      "code": "600938",
+      "name": "中国海油",
+      "mainNetInflowYi": 0.08,
+      "mainNetInflow5dYi": 3.65,
+      "mainNetInflow10dYi": 3.28
+    },
+    "600183": {
+      "code": "600183",
+      "name": "生益科技",
+      "mainNetInflowYi": 1.12,
+      "mainNetInflow5dYi": -15.33,
+      "mainNetInflow10dYi": -15.16
+    },
+    "000792": {
+      "code": "000792",
+      "name": "盐湖股份",
+      "mainNetInflowYi": 0.05,
+      "mainNetInflow5dYi": -3.24,
+      "mainNetInflow10dYi": -4.08
+    },
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": 0.06,
+      "mainNetInflow5dYi": 0.19,
+      "mainNetInflow10dYi": -0.69
+    },
+    "000538": {
+      "code": "000538",
+      "name": "云南白药",
+      "mainNetInflowYi": -0.19,
+      "mainNetInflow5dYi": 1.01,
+      "mainNetInflow10dYi": 0.11
+    },
+    "000423": {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "mainNetInflowYi": -0.06,
+      "mainNetInflow5dYi": 0.53,
+      "mainNetInflow10dYi": -0.37
+    }
+  },
   "paper_holdings": [
     {
       "code": "601899",
