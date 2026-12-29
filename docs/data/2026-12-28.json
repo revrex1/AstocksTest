@@ -967,8 +967,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "玻璃玻纤",
+      "changePct": 2.89,
+      "mainNetInflowYi": 5.49,
+      "leader": "山东玻纤"
+    },
+    {
+      "name": "种植业",
+      "changePct": 1.91,
+      "mainNetInflowYi": 1.51,
+      "leader": "万向德农"
+    },
+    {
+      "name": "航运港口",
+      "changePct": 1.79,
+      "mainNetInflowYi": -0.93,
+      "leader": "北部湾港"
+    },
+    {
+      "name": "航空装备Ⅱ",
+      "changePct": 1.78,
+      "mainNetInflowYi": 1.02,
+      "leader": "立航科技"
+    },
+    {
+      "name": "通信设备",
+      "changePct": 1.61,
+      "mainNetInflowYi": 20.49,
+      "leader": "长进光子"
+    },
+    {
+      "name": "轨交设备Ⅱ",
+      "changePct": 1.6,
+      "mainNetInflowYi": 0.27,
+      "leader": "通业科技"
+    },
+    {
+      "name": "航海装备Ⅱ",
+      "changePct": 1.57,
+      "mainNetInflowYi": 1.56,
+      "leader": "中国船舶"
+    },
+    {
+      "name": "普钢",
+      "changePct": 1.57,
+      "mainNetInflowYi": -0.07,
+      "leader": "华菱钢铁"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": 5.57,
+      "mainNetInflow5dYi": -62.31,
+      "mainNetInflow10dYi": -37.36
+    },
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": -3.61,
+      "mainNetInflow5dYi": -0.78,
+      "mainNetInflow10dYi": -3.08
+    },
+    "002916": {
+      "code": "002916",
+      "name": "深南电路",
+      "mainNetInflowYi": 0.87,
+      "mainNetInflow5dYi": -10.67,
+      "mainNetInflow10dYi": -16.54
+    },
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": 1.45,
+      "mainNetInflow5dYi": -23.12,
+      "mainNetInflow10dYi": -17.56
+    },
+    "300274": {
+      "code": "300274",
+      "name": "阳光电源",
+      "mainNetInflowYi": -1.15,
+      "mainNetInflow5dYi": 2.12,
+      "mainNetInflow10dYi": -2.06
+    },
+    "603799": {
+      "code": "603799",
+      "name": "华友钴业",
+      "mainNetInflowYi": -0.65,
+      "mainNetInflow5dYi": -1.41,
+      "mainNetInflow10dYi": -2.97
+    },
+    "600867": {
+      "code": "600867",
+      "name": "通化东宝",
+      "mainNetInflowYi": -0.0,
+      "mainNetInflow5dYi": -0.16,
+      "mainNetInflow10dYi": -0.12
+    },
+    "000568": {
+      "code": "000568",
+      "name": "泸州老窖",
+      "mainNetInflowYi": 1.12,
+      "mainNetInflow5dYi": 4.06,
+      "mainNetInflow10dYi": 0.43
+    }
+  },
   "paper_holdings": [
     {
       "code": "601899",
