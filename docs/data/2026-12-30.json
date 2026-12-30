@@ -941,8 +941,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "乘用车",
+      "changePct": 3.47,
+      "mainNetInflowYi": 6.04,
+      "leader": "比亚迪"
+    },
+    {
+      "name": "航海装备Ⅱ",
+      "changePct": 3.38,
+      "mainNetInflowYi": 3.39,
+      "leader": "恒力重工"
+    },
+    {
+      "name": "电池",
+      "changePct": 3.15,
+      "mainNetInflowYi": 34.96,
+      "leader": "海科新源"
+    },
+    {
+      "name": "航运港口",
+      "changePct": 2.89,
+      "mainNetInflowYi": 0.29,
+      "leader": "海通发展"
+    },
+    {
+      "name": "煤炭开采",
+      "changePct": 2.64,
+      "mainNetInflowYi": -2.19,
+      "leader": "晋控煤业"
+    },
+    {
+      "name": "白酒Ⅱ",
+      "changePct": 2.15,
+      "mainNetInflowYi": 4.07,
+      "leader": "今世缘"
+    },
+    {
+      "name": "炼化及贸易",
+      "changePct": 2.07,
+      "mainNetInflowYi": -0.88,
+      "leader": "东华能源"
+    },
+    {
+      "name": "小金属",
+      "changePct": 2.05,
+      "mainNetInflowYi": 15.34,
+      "leader": "章源钨业"
+    }
+  ],
+  "fundflow": {
+    "300308": {
+      "code": "300308",
+      "name": "中际旭创",
+      "mainNetInflowYi": -8.31,
+      "mainNetInflow5dYi": -4.63,
+      "mainNetInflow10dYi": -21.66
+    },
+    "002463": {
+      "code": "002463",
+      "name": "沪电股份",
+      "mainNetInflowYi": -1.5,
+      "mainNetInflow5dYi": -5.73,
+      "mainNetInflow10dYi": -13.6
+    },
+    "000423": {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "mainNetInflowYi": 0.17,
+      "mainNetInflow5dYi": 0.45,
+      "mainNetInflow10dYi": -0.63
+    },
+    "300750": {
+      "code": "300750",
+      "name": "宁德时代",
+      "mainNetInflowYi": 12.36,
+      "mainNetInflow5dYi": -2.62,
+      "mainNetInflow10dYi": 2.92
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": 0.26,
+      "mainNetInflow5dYi": -3.26,
+      "mainNetInflow10dYi": 0.44
+    },
+    "600938": {
+      "code": "600938",
+      "name": "中国海油",
+      "mainNetInflowYi": 0.27,
+      "mainNetInflow5dYi": 2.82,
+      "mainNetInflow10dYi": 2.75
+    },
+    "300274": {
+      "code": "300274",
+      "name": "阳光电源",
+      "mainNetInflowYi": -0.35,
+      "mainNetInflow5dYi": -2.25,
+      "mainNetInflow10dYi": -5.07
+    },
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": 0.1,
+      "mainNetInflow5dYi": -0.11,
+      "mainNetInflow10dYi": -0.03
+    }
+  },
   "paper_holdings": [
     {
       "code": "601899",
