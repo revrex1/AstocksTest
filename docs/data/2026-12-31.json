@@ -916,8 +916,114 @@
       }
     }
   ],
-  "sectors": null,
-  "fundflow": null,
+  "sectors": [
+    {
+      "name": "软件开发",
+      "changePct": 7.06,
+      "mainNetInflowYi": 49.54,
+      "leader": "迪普科技"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "changePct": 6.94,
+      "mainNetInflowYi": 56.66,
+      "leader": "网宿科技"
+    },
+    {
+      "name": "工业金属",
+      "changePct": 6.31,
+      "mainNetInflowYi": 46.18,
+      "leader": "洛阳钼业"
+    },
+    {
+      "name": "数字媒体",
+      "changePct": 4.46,
+      "mainNetInflowYi": 3.11,
+      "leader": "芒果超媒"
+    },
+    {
+      "name": "计算机设备",
+      "changePct": 3.95,
+      "mainNetInflowYi": 22.58,
+      "leader": "同有科技"
+    },
+    {
+      "name": "航天装备Ⅱ",
+      "changePct": 3.92,
+      "mainNetInflowYi": 1.69,
+      "leader": "中国卫通"
+    },
+    {
+      "name": "家电零部件Ⅱ",
+      "changePct": 3.8,
+      "mainNetInflowYi": 2.8,
+      "leader": "华翔股份"
+    },
+    {
+      "name": "互联网电商",
+      "changePct": 3.26,
+      "mainNetInflowYi": 0.48,
+      "leader": "ST易购"
+    }
+  ],
+  "fundflow": {
+    "601899": {
+      "code": "601899",
+      "name": "紫金矿业",
+      "mainNetInflowYi": 13.58,
+      "mainNetInflow5dYi": -0.58,
+      "mainNetInflow10dYi": 0.27
+    },
+    "600066": {
+      "code": "600066",
+      "name": "宇通客车",
+      "mainNetInflowYi": -0.05,
+      "mainNetInflow5dYi": 0.12,
+      "mainNetInflow10dYi": 0.05
+    },
+    "000538": {
+      "code": "000538",
+      "name": "云南白药",
+      "mainNetInflowYi": 0.27,
+      "mainNetInflow5dYi": 1.04,
+      "mainNetInflow10dYi": 0.21
+    },
+    "000423": {
+      "code": "000423",
+      "name": "东阿阿胶",
+      "mainNetInflowYi": 0.02,
+      "mainNetInflow5dYi": 0.63,
+      "mainNetInflow10dYi": -0.08
+    },
+    "603259": {
+      "code": "603259",
+      "name": "药明康德",
+      "mainNetInflowYi": 1.69,
+      "mainNetInflow5dYi": -2.33,
+      "mainNetInflow10dYi": -2.94
+    },
+    "600690": {
+      "code": "600690",
+      "name": "海尔智家",
+      "mainNetInflowYi": 0.56,
+      "mainNetInflow5dYi": -0.37,
+      "mainNetInflow10dYi": 0.6
+    },
+    "600415": {
+      "code": "600415",
+      "name": "小商品城",
+      "mainNetInflowYi": -0.17,
+      "mainNetInflow5dYi": 0.1,
+      "mainNetInflow10dYi": -0.6
+    },
+    "600011": {
+      "code": "600011",
+      "name": "华能国际",
+      "mainNetInflowYi": -0.42,
+      "mainNetInflow5dYi": 0.13,
+      "mainNetInflow10dYi": 0.15
+    }
+  },
   "paper_holdings": [
     {
       "code": "300308",
