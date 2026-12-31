@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31 09:32:46",
+  "updated_at": "2026-12-31 15:05:35",
   "capital": 100000.0,
-  "equity": 93124.71,
-  "cash": 2103.71,
-  "open_cost": 90827.59,
-  "open_value": 91021.0,
-  "unrealized": 193.41,
-  "realized": -7068.7,
-  "total_return": -0.0688,
-  "exposure": 0.9774,
+  "equity": 94539.7,
+  "cash": 9960.7,
+  "open_cost": 83531.26,
+  "open_value": 84579.0,
+  "unrealized": 1047.74,
+  "realized": -6508.04,
+  "total_return": -0.0546,
+  "exposure": 0.8946,
   "max_positions": 8,
   "curve": [
     {
@@ -540,9 +540,35 @@
       "ret": -0.0092,
       "cum": -0.0688,
       "positions": 7
+    },
+    {
+      "date": "2026-12-31",
+      "cash": 9960.7,
+      "value": 84579.0,
+      "equity": 94539.7,
+      "pnl": 1414.99,
+      "ret": 0.0152,
+      "cum": -0.0546,
+      "positions": 6
     }
   ],
   "positions": [
+    {
+      "code": "601168",
+      "name": "西部矿业",
+      "rating": "强推",
+      "fill_date": "2026-12-04",
+      "fill_price": 24.54,
+      "qty": 400,
+      "shares": 300,
+      "last_price": 28.18,
+      "cost": 7365.82,
+      "value": 8454.0,
+      "pnl": 1088.18,
+      "pnl_pct": 0.1477,
+      "stop_price": 23.61,
+      "ret_pct": 0.1362
+    },
     {
       "code": "000568",
       "name": "泸州老窖",
@@ -551,45 +577,13 @@
       "fill_price": 87.09,
       "qty": 100,
       "shares": 100,
-      "last_price": 93.35,
+      "last_price": 93.6,
       "cost": 8714.09,
-      "value": 9335.0,
-      "pnl": 620.91,
-      "pnl_pct": 0.0713,
+      "value": 9360.0,
+      "pnl": 645.91,
+      "pnl_pct": 0.0741,
       "stop_price": 84.35,
-      "ret_pct": 0.0713
-    },
-    {
-      "code": "601168",
-      "name": "西部矿业",
-      "rating": "强推",
-      "fill_date": "2026-12-04",
-      "fill_price": 24.54,
-      "qty": 400,
-      "shares": 400,
-      "last_price": 25.62,
-      "cost": 9821.1,
-      "value": 10248.0,
-      "pnl": 426.9,
-      "pnl_pct": 0.0435,
-      "stop_price": 23.61,
-      "ret_pct": 0.0435
-    },
-    {
-      "code": "601899",
-      "name": "紫金矿业",
-      "rating": "强推",
-      "fill_date": "2026-12-28",
-      "fill_price": 24.18,
-      "qty": 200,
-      "shares": 200,
-      "last_price": 24.84,
-      "cost": 4841.05,
-      "value": 4968.0,
-      "pnl": 126.95,
-      "pnl_pct": 0.0262,
-      "stop_price": 22.38,
-      "ret_pct": 0.0262
+      "ret_pct": 0.0741
     },
     {
       "code": "688008",
@@ -599,13 +593,13 @@
       "fill_price": 135.34,
       "qty": 100,
       "shares": 100,
-      "last_price": 135.36,
+      "last_price": 138.55,
       "cost": 13539.14,
-      "value": 13536.0,
-      "pnl": -3.14,
-      "pnl_pct": -0.0002,
+      "value": 13855.0,
+      "pnl": 315.86,
+      "pnl_pct": 0.0233,
       "stop_price": 129.66,
-      "ret_pct": -0.0002
+      "ret_pct": 0.0233
     },
     {
       "code": "601600",
@@ -615,13 +609,13 @@
       "fill_price": 7.6,
       "qty": 1300,
       "shares": 1300,
-      "last_price": 7.55,
+      "last_price": 7.75,
       "cost": 9885.1,
-      "value": 9815.0,
-      "pnl": -70.1,
-      "pnl_pct": -0.0071,
+      "value": 10075.0,
+      "pnl": 189.9,
+      "pnl_pct": 0.0192,
       "stop_price": 7.24,
-      "ret_pct": -0.0071
+      "ret_pct": 0.0192
     },
     {
       "code": "600938",
@@ -631,13 +625,13 @@
       "fill_price": 33.36,
       "qty": 300,
       "shares": 200,
-      "last_price": 31.47,
+      "last_price": 31.78,
       "cost": 6675.4,
-      "value": 6294.0,
-      "pnl": -381.4,
-      "pnl_pct": -0.0571,
+      "value": 6356.0,
+      "pnl": -319.4,
+      "pnl_pct": -0.0478,
       "stop_price": 28.04,
-      "ret_pct": -0.066
+      "ret_pct": -0.0598
     },
     {
       "code": "300308",
@@ -647,23 +641,65 @@
       "fill_price": 373.42,
       "qty": 100,
       "shares": 100,
-      "last_price": 368.25,
+      "last_price": 364.79,
       "cost": 37351.71,
-      "value": 36825.0,
-      "pnl": -526.71,
-      "pnl_pct": -0.0141,
+      "value": 36479.0,
+      "pnl": -872.71,
+      "pnl_pct": -0.0234,
       "stop_price": 351.82,
-      "ret_pct": -0.0141
+      "ret_pct": -0.0234
     }
   ],
   "trades": [
     {
-      "trade_date": "2026-12-30",
+      "trade_date": "2026-12-31",
       "code": "000423",
       "name": "东阿阿胶",
       "rating": "强推",
       "status": "pending",
       "exit_reason": null,
+      "entry_target": 52.8,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-31",
+      "code": "000538",
+      "name": "云南白药",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 56.61,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-31",
+      "code": "600066",
+      "name": "宇通客车",
+      "rating": "强推",
+      "status": "pending",
+      "exit_reason": null,
+      "entry_target": 33.04,
+      "fill_date": null,
+      "fill_price": null,
+      "qty": 0,
+      "ret_pct": null,
+      "hold_days": 0
+    },
+    {
+      "trade_date": "2026-12-30",
+      "code": "000423",
+      "name": "东阿阿胶",
+      "rating": "强推",
+      "status": "expired",
+      "exit_reason": "superseded",
       "entry_target": 52.29,
       "fill_date": null,
       "fill_price": null,
@@ -690,8 +726,8 @@
       "code": "600183",
       "name": "生益科技",
       "rating": "强推",
-      "status": "pending",
-      "exit_reason": null,
+      "status": "expired",
+      "exit_reason": "expired",
       "entry_target": 53.11,
       "fill_date": null,
       "fill_price": null,
@@ -746,14 +782,14 @@
       "code": "601899",
       "name": "紫金矿业",
       "rating": "强推",
-      "status": "open",
-      "exit_reason": null,
+      "status": "closed",
+      "exit_reason": "tp1",
       "entry_target": 24.18,
       "fill_date": "2026-12-28",
       "fill_price": 24.18,
       "qty": 200,
-      "ret_pct": 0.0262,
-      "hold_days": 2
+      "ret_pct": 0.0643,
+      "hold_days": 3
     },
     {
       "trade_date": "2026-12-25",
@@ -850,8 +886,8 @@
       "fill_date": "2026-12-24",
       "fill_price": 373.42,
       "qty": 100,
-      "ret_pct": -0.0141,
-      "hold_days": 4
+      "ret_pct": -0.0234,
+      "hold_days": 5
     },
     {
       "trade_date": "2026-12-23",
@@ -864,8 +900,8 @@
       "fill_date": "2026-12-23",
       "fill_price": 135.34,
       "qty": 100,
-      "ret_pct": -0.0002,
-      "hold_days": 5
+      "ret_pct": 0.0233,
+      "hold_days": 6
     },
     {
       "trade_date": "2026-12-23",
@@ -1158,8 +1194,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 87.09,
       "qty": 100,
-      "ret_pct": 0.0713,
-      "hold_days": 10
+      "ret_pct": 0.0741,
+      "hold_days": 11
     },
     {
       "trade_date": "2026-12-14",
@@ -1410,8 +1446,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "ret_pct": 0.0435,
-      "hold_days": 18
+      "ret_pct": 0.1362,
+      "hold_days": 19
     },
     {
       "trade_date": "2026-12-04",
@@ -1438,8 +1474,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "ret_pct": -0.0071,
-      "hold_days": 18
+      "ret_pct": 0.0192,
+      "hold_days": 19
     },
     {
       "trade_date": "2026-12-04",
@@ -2334,8 +2370,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "ret_pct": -0.066,
-      "hold_days": 41
+      "ret_pct": -0.0598,
+      "hold_days": 42
     },
     {
       "trade_date": "2026-11-02",
@@ -3039,17 +3075,17 @@
     }
   ],
   "stats": {
-    "orders": 170,
+    "orders": 173,
     "filled": 22,
-    "open": 7,
-    "closed": 15,
-    "pending": 3,
-    "expired": 145,
-    "fill_rate": 0.1294,
-    "win_rate": 0.2667,
+    "open": 6,
+    "closed": 16,
+    "pending": 4,
+    "expired": 147,
+    "fill_rate": 0.1272,
+    "win_rate": 0.3125,
     "verdict": [
       "需修正",
-      "15 笔平仓胜率 27%、期望 -3.84%/笔，买卖点需重设"
+      "16 笔平仓胜率 31%、期望 -3.20%/笔，买卖点需重设"
     ]
   }
 }

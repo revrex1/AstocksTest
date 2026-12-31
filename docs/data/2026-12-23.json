@@ -1063,27 +1063,14 @@
   },
   "paper_holdings": [
     {
-      "code": "601899",
-      "name": "紫金矿业",
-      "rating": "强推",
-      "fill_date": "2026-12-28",
-      "fill_price": 24.18,
-      "qty": 200,
-      "last_price": 24.84,
-      "ret_pct": 0.0262,
-      "stop_price": 22.38,
-      "exit_date": null,
-      "exit_reason": null
-    },
-    {
       "code": "300308",
       "name": "中际旭创",
       "rating": "强推",
       "fill_date": "2026-12-24",
       "fill_price": 373.42,
       "qty": 100,
-      "last_price": 368.25,
-      "ret_pct": -0.0141,
+      "last_price": 364.79,
+      "ret_pct": -0.0234,
       "stop_price": 351.82,
       "exit_date": null,
       "exit_reason": null
@@ -1095,8 +1082,8 @@
       "fill_date": "2026-12-23",
       "fill_price": 135.34,
       "qty": 100,
-      "last_price": 135.36,
-      "ret_pct": -0.0002,
+      "last_price": 138.55,
+      "ret_pct": 0.0233,
       "stop_price": 129.66,
       "exit_date": null,
       "exit_reason": null
@@ -1108,8 +1095,8 @@
       "fill_date": "2026-12-16",
       "fill_price": 87.09,
       "qty": 100,
-      "last_price": 93.35,
-      "ret_pct": 0.0713,
+      "last_price": 93.6,
+      "ret_pct": 0.0741,
       "stop_price": 84.35,
       "exit_date": null,
       "exit_reason": null
@@ -1121,10 +1108,10 @@
       "fill_date": "2026-12-04",
       "fill_price": 24.54,
       "qty": 400,
-      "last_price": 25.62,
-      "ret_pct": 0.0435,
+      "last_price": 28.18,
+      "ret_pct": 0.1362,
       "stop_price": 23.61,
-      "exit_date": null,
+      "exit_date": "2026-12-31",
       "exit_reason": null
     },
     {
@@ -1134,8 +1121,8 @@
       "fill_date": "2026-12-04",
       "fill_price": 7.6,
       "qty": 1300,
-      "last_price": 7.55,
-      "ret_pct": -0.0071,
+      "last_price": 7.75,
+      "ret_pct": 0.0192,
       "stop_price": 7.24,
       "exit_date": null,
       "exit_reason": null
@@ -1147,8 +1134,8 @@
       "fill_date": "2026-11-03",
       "fill_price": 33.36,
       "qty": 300,
-      "last_price": 31.47,
-      "ret_pct": -0.066,
+      "last_price": 31.78,
+      "ret_pct": -0.0598,
       "stop_price": 28.04,
       "exit_date": "2026-12-23",
       "exit_reason": null
