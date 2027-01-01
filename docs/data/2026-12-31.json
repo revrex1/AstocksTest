@@ -932,7 +932,7 @@
     {
       "name": "工业金属",
       "changePct": 6.31,
-      "mainNetInflowYi": 46.18,
+      "mainNetInflowYi": 46.17,
       "leader": "洛阳钼业"
     },
     {
@@ -970,7 +970,7 @@
     "601899": {
       "code": "601899",
       "name": "紫金矿业",
-      "mainNetInflowYi": 13.58,
+      "mainNetInflowYi": 13.57,
       "mainNetInflow5dYi": -0.58,
       "mainNetInflow10dYi": 0.27
     },
